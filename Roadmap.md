@@ -14,47 +14,44 @@ QISKit will continue to update regularly, and we'll make progress against each o
 
 * Load/Save a quantum program: The ability to save a quantum program and the results from a quantum program for analyzation at a later time.
 
-* functions to make building quantum circuits faster (QFT, adding a control qubit to a gate, approximating a unitary transformation etc)
+* functions to make building quantum circuits faster (QFT, adding a control qubit to a gate, approximating a unitary transformation etc).
 
-* functions to initiate a quantum state 
+* functions to initiate a quantum state.
 
 * tools for making experiments for randomized benchmarking, quantum volume, etc. 
 
-# Improved compiling and running of quantum programs
+* tools for making quantum tomography simpler and better state reconstruction methods. 
 
-* Experiment working with the qobj and fixing the return error for qubit labels
+# Improved compiling and running of quantum programs.
+
+* Experiment working with the qobj and fixing the return error for qubit labels.
+
+* Returning the calibrations for the user to better correct for measurement crosstalk error
 
 * Introducing a cleaner job running class
 
 * making the complier more modular with configuration options to allow better control of the compile stage
 
-* adding more advance coupling methods
+      - Randomized compiling for reducing error
+      - CNOT + SU(2) template-based optimization
+      - CNOT + SU(2) peephole optimization
+      - Do we want to consider circuit synthesis over discrete gate sets?
 
 # Methods for combining data from quantum programs and visualizations
 
-* Data processing tools:
+* Data processing tools: Tools for better fitting returned data.
 
-* Visualization tools:  
+* Visualization tools: interactive plotting quantum results, quantum states, and quantum maps. 
+ 
+# Backend documentation and integration
 
-## Backend documentation and integration
+* Tools for interacting with the hardware backends easier (including estimating circuit lengths and run time)
 
-## Better compiling tools
+# Improved and more simulator backends
 
-- Randomized compiling for reducing error
-- CNOT + SU(2) template-based optimization
-- CNOT + SU(2) peephole optimization
-- Do we want to consider circuit synthesis over discrete gate sets?
+* Adding noise simulators 
 
-## Improved simulation 
-
-## Extra tools for optimizations 
-
-## Extra tools for tomography
-
-## Extra tools for randomized benchmarking
-
-# Improved simulators
-
+* Clifford simulators
 
 # Summary
 
