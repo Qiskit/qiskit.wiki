@@ -14,7 +14,10 @@ QISKit will continue to update regularly, and we'll make progress against each o
 
 * Load/Save a quantum program: The ability to save a quantum program and the results from a quantum program for analyzation at a later time.
 
-* functions to make building quantum circuits faster (QFT, adding a control qubit to a gate, approximating a unitary transformation etc).
+* functions to make building quantum circuits faster 
+      - QFT
+      - adding a control qubit to a gate
+      - approximating a unitary transformation
 
 * functions to initiate a quantum state.
 
