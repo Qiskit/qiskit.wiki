@@ -1,1 +1,1 @@
-Welcome to the qiskit-sdk-py wiki!
+Welcome to the QISKit wiki!
