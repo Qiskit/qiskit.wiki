@@ -4,8 +4,26 @@ This page contains a list of issues commonly encountered when installing/using Q
 
 ## Topics
 
+* [General notes](#general-notes)
+* [Errors during `pip install qiskit`](#errors-during-pip-install-qiskit)
+    * [Cannot remove entries from nonexistent file easy-install.pth](#cannot-remove-entries-from-nonexistent-file-easy-installpth)
+* [Problems running "Getting Started with the QISKit SDK" Jupyter notebook](#problems-running-getting-started-with-the-qiskit-sdk-jupyter-notebook)
+* [Problems running Jupyter notebook cells containing "import" statements](#problems-running-jupyter-notebook-cells-containing-import-statements)
+* [Problems running "Superposition and entanglement" Jupyter notebook](#problems-running-superposition-and-entanglement-jupyter-notebook)
+
 ### General notes
 * Except when specified, commands listed below should be run from an OS command prompt, not a Jupyter notebook.
+
+### Errors during `pip install qiskit`
+
+#### Cannot remove entries from nonexistent file easy-install.pth
+
+If this occurs, in a new conda environment, and before doing `pip install qiskit`, upgrade setuptools:
+
+```
+pip install --upgrade setuptools --ignore-installed
+pip install qiskit
+```
 
 ### Problems running "Getting Started with the QISKit SDK" Jupyter notebook
 * **Error at `make env`: command not found** On Mac or Windows, the most likely issue is that you don't have a make utility installed. If running Mac OS X, you can get a make utility by downloading Xcode from the App Store. If running Windows, you would likely need to install multiple additional utilities; the easiest solution is probably to simply run the following commands instead of trying to use the makefile: `conda create -y -n QISKitenv python=3 pip; activate QISKitenv; pip install -r requires.txt`
@@ -21,8 +39,6 @@ This page contains a list of issues commonly encountered when installing/using Q
 
 ### Problems running "Superposition and entanglement" Jupyter notebook
 * **Error at any `plot_histogram` command: "ValueError: could not convert string to float: 'Error in circuit name'"**: Two possible reasons for this error: the circuit name specified in the plot_histogram command is invalid (unlikely if you haven't modified the code in the notebook) or, more likely, your quantum program has not yet been successfully run. If your program has not yet been successfully run, that may be because you accidentally skipped the cell containing the execution or because the execution encountered a problem.
-
-### Problems running "Entanglement revisited" Jupyter notebook
 
 ## Additional notes
 * Please add commonly encountered issues to this page even if you don't know the best solution.
