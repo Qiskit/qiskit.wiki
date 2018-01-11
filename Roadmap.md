@@ -1,6 +1,6 @@
-# The QISKit Roadmap 2017
+# The QISKit Roadmap 2018
 
-With a very successful r0.3 release behind us, now is a good time to look towards the future. We are going to look out 6-12 months to establish a set of goals we want to work towards. When planning, we typically look at potential work from three perspectives:
+With a very successful r0.4 release behind us, now is a good time to look towards the future. We are going to look out 6-12 months to establish a set of goals we want to work towards. When planning, we typically look at potential work from three perspectives:
 
 * **Streamlining the building of quantum programs:** As the quantum programs get more advanced we need new features to make the work flow simpler. Features include load/save, better inquires about backend information (estimated program size/status/time laps), tools for making quantum circuits, and libraries to load different quantum programs (tomography/randomized benchmarking/vqe algorithms).
  
@@ -20,11 +20,7 @@ QISKit will continue to update regularly, and we'll make progress against each o
       - adding a control qubit to a gate
       - approximating a unitary transformation
 
-* functions to initiate a quantum state.
-
 * tools for making experiments for randomized benchmarking, quantum volume, etc. 
-
-* tools for making quantum tomography simpler and better state reconstruction methods. 
 
 # Improved compiling and running of quantum programs.
 
