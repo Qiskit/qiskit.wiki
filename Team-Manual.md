@@ -75,6 +75,8 @@ The title of the pull request should be descriptive and for humans, because you 
 
 When the pull request is created, code owners will be assigned as reviewers automatically but the one taking the review must assign herself as assignee. If someone else should be a reviewer, the owners of the repository should add it manually.
 
+It seems obvious but, please, **don't approve your own changes**. Request another team mate to do it, prefer a code owner.
+
 Now the reviewers must do a code review, which will lead to discussions and possible modifications.
 
 In order to ease the reviewing tasks, **don't rebase nor modify the history of the PR after the first review has started**. To keep your code up to date with master, use merge instead of rebase.
