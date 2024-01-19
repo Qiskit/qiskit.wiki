@@ -1,1 +1,0 @@
-https://github.com/Qiskit/qiskit-terra/issues/1887
