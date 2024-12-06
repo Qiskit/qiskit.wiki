@@ -1,13 +1,53 @@
-<!-- # Introduction
+<!--
+<details>
+  <summary>Introduction</summary>
 
 `TODO` Suggest to test against main.
-
+</details>
 -->
+<details>
+  <summary>Long-term Releases</summary>
+
+# Qiskit 2.3
+
+ - Add C FFI for building custom transpiler passes
+ - Work on improving runtime efficiency of transpiler
+ - Support for synthesis floor planning of abstract blocks
+
+# Qiskit 2.2
+
+ - Expand C FFI to include:
+   * Nested gate definitions
+   * Individual transpiler passes
+ - Work on improving runtime efficiency of transpiler
+ - Improved infrastructure for context aware synthesis
+ - Compilation of circuits + observables
+
+# Qiskit 2.1
+
+> :checkered_flag: [2.1.0 milestone](https://github.com/Qiskit/qiskit/milestone/71)
+
+ - Expand C FFI to include:
+   * Circuit construction with standard gates
+   * Target representation
+   * Transpiler function (to compile circuits for target)
+ - Expand the target to better support next generation of quantum hardware
+ - Work on improving runtime efficiency of transpiler
+
+</details>
 
 # Qiskit 2.0
 
 > :checkered_flag: [2.0.0 milestone](https://github.com/Qiskit/qiskit/milestone/61)
 
+ - Migrate the remaining core data model for circuits to Rust
+ - Enable creating a circuit from Rust without Python interpreter.
+ - Add C FFI to Qiskit with interface to construct observables from compiled languages
+ - Add option to build Qiskit C FFI as a standalone dynamic library
+ - Add support for abstract timing of dynamic circuits
+ - Annotated boxes in circuits
+ - Work on improving runtime efficiency of transpiler
+ - Better layout/routing algorithms for modular hardware with high error links
  - Removal of pulse, BackendV1, qobj, and extraneous circuit model attributes
 
 # Qiskit 1.4
