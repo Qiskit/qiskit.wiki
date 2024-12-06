@@ -8,6 +8,8 @@
 
 > :checkered_flag: [2.0.0 milestone](https://github.com/Qiskit/qiskit/milestone/61)
 
+ - Removal of pulse, BackendV1, qobj, and extraneous circuit model attributes
+
 # Qiskit 1.4
 
 > [!IMPORTANT]
