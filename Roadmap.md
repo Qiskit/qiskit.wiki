@@ -28,7 +28,7 @@
 > :checkered_flag: [2.1.0 milestone](https://github.com/Qiskit/qiskit/milestone/71)
 
  - Expand C FFI to include:
-   * Circuit construction with standard gates
+   * [Circuit construction with standard gates](https://github.com/Qiskit/qiskit/issues/13276) 
    * Target representation
    * Transpiler function (to compile circuits for target)
  - Expand the target to better support next generation of quantum hardware
@@ -48,7 +48,15 @@
  - Annotated boxes in circuits
  - Work on improving runtime efficiency of transpiler
  - Better layout/routing algorithms for modular hardware with high error links
- - Removal of pulse, BackendV1, qobj, and extraneous circuit model attributes
+ - OpenQASM exporters in Rust: [QASM3](https://github.com/Qiskit/qiskit/issues/13145)
+ - [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
+ - Removal of deprecated code in 1.*:
+   * pulse
+   * [Provider ABC](https://github.com/Qiskit/qiskit/pull/13435)
+   * BackendV1
+   * [condition/c_if, duration, and unit](https://github.com/Qiskit/qiskit/pull/13506)
+   * qobj
+   * extraneous circuit model attributes
 
 # Qiskit 1.4
 
