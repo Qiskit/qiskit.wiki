@@ -44,7 +44,7 @@
  - Enable creating a circuit from Rust without Python interpreter.
  - Add C FFI to Qiskit with interface to construct observables from compiled languages
  - Add option to build Qiskit C FFI as a standalone dynamic library
- - Add support for abstract timing of dynamic circuits
+ - Add support for deferred timing of dynamic circuits
  - Annotated boxes in circuits
  - Work on improving runtime efficiency of transpiler
  - Better layout/routing algorithms for modular hardware with high error links
