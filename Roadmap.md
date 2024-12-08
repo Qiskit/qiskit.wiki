@@ -54,7 +54,7 @@
    * pulse
    * [Provider ABC](https://github.com/Qiskit/qiskit/pull/13435)
    * BackendV1
-   * [condition/c_if, duration, and unit](https://github.com/Qiskit/qiskit/pull/13506)
+   * [`.condition`/`c_if`, `.duration`, and `.unit`](https://github.com/Qiskit/qiskit/pull/13506)
    * qobj
    * extraneous circuit model attributes
 
