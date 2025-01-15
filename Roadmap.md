@@ -11,12 +11,11 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 :exclamation: Would be great if this item makes it in.  
 :grey_exclamation: This is a nice-to-have.   
 
-**Progress:**  
-:new_moon: Has not yet started.  
-:waning_crescent_moon: Just started. Too soon to tell if it will make it into the release.  
-:last_quarter_moon: In progress. Maybe it makes it, maybe get bump to the next release.  
-:waning_gibbous_moon: Almost done. It has a really good chance to make it in the release.    
-:full_moon: Done
+**Status:**  
+🧍 Not yet started.  
+🏃 On track. On the right path to make it into the release.  
+⚠️ At risk. There’s a chance this might need to be bumped to the next release.  
+✅ Done or practically done.  
 </details>
 
 <details>
@@ -54,7 +53,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 > :checkered_flag: [2.0.0 milestone](https://github.com/Qiskit/qiskit/milestone/61)
 
- - Migrate the remaining core data model for circuits to Rust
+ - 🏃 Migrate the remaining core data model for circuits to Rust
  - Enable creating a circuit from Rust without Python interpreter.
  - Add C FFI to Qiskit with interface to construct observables from compiled languages
  - Add option to build Qiskit C FFI as a standalone dynamic library
@@ -64,11 +63,11 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - Better layout/routing algorithms for modular hardware with high error links
  - OpenQASM exporters in Rust: [QASM3](https://github.com/Qiskit/qiskit/issues/13145)
  - [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
- - ‼️🌗 Removal of deprecated code in 1.*:
-   * 🌑 pulse
-   * 🌗 [Provider ABC](https://github.com/Qiskit/qiskit/pull/13435)
+ - ‼️🏃 Removal of deprecated code in 1.*:
+   * 🧍 pulse
+   * 🏃 [Provider ABC](https://github.com/Qiskit/qiskit/pull/13435)
    * BackendV1
-   * 🌗 [`.condition`/`c_if`, `.duration`, and `.unit`](https://github.com/Qiskit/qiskit/pull/13506)
+   * 🏃 [`.condition`/`c_if`, `.duration`, and `.unit`](https://github.com/Qiskit/qiskit/pull/13506)
    * qobj
    * extraneous circuit model attributes
 
