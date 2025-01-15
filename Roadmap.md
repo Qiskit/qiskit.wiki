@@ -4,6 +4,22 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 </details>
 
 <details>
+  <summary>Legend</summary>
+
+**Priority:**   
+:bangbang: This item is very important for this release.  
+:exclamation: Would be great if this item makes it in.  
+:grey_exclamation: This is a nice-to-have.   
+
+**Progress:**  
+:new_moon: Has not yet started.  
+:waning_crescent_moon: Just started. Too soon to tell if it will make it into the release.  
+:last_quarter_moon: In progress. Maybe it makes it, maybe get bump to the next release.  
+:waning_gibbous_moon: Almost done. It has a really good chance to make it in the release.    
+:full_moon: Done
+</details>
+
+<details>
   <summary>Long-term Releases</summary>
 
 # Qiskit 2.3
@@ -42,17 +58,17 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - Enable creating a circuit from Rust without Python interpreter.
  - Add C FFI to Qiskit with interface to construct observables from compiled languages
  - Add option to build Qiskit C FFI as a standalone dynamic library
- - Add support for deferred timing of dynamic circuits
- - Annotated boxes in circuits
+ - ‼️ Add support for deferred timing of dynamic circuits
+ - ‼️ Annotated boxes in circuits
  - Work on improving runtime efficiency of transpiler
  - Better layout/routing algorithms for modular hardware with high error links
  - OpenQASM exporters in Rust: [QASM3](https://github.com/Qiskit/qiskit/issues/13145)
  - [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
- - Removal of deprecated code in 1.*:
-   * pulse
-   * [Provider ABC](https://github.com/Qiskit/qiskit/pull/13435)
+ - ‼️🌗 Removal of deprecated code in 1.*:
+   * 🌑 pulse
+   * 🌗 [Provider ABC](https://github.com/Qiskit/qiskit/pull/13435)
    * BackendV1
-   * [`.condition`/`c_if`, `.duration`, and `.unit`](https://github.com/Qiskit/qiskit/pull/13506)
+   * 🌗 [`.condition`/`c_if`, `.duration`, and `.unit`](https://github.com/Qiskit/qiskit/pull/13506)
    * qobj
    * extraneous circuit model attributes
 
