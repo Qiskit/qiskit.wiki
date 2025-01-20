@@ -66,7 +66,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - OpenQASM exporters in Rust: [QASM3](https://github.com/Qiskit/qiskit/issues/13145)
  - [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
  - ‼️ ▶️ Removal of deprecated code in 1.*:
-   * ⏸️ pulse
+   * ⏸️ [pulse](https://github.com/Qiskit/qiskit/issues/13662)
    * ▶️ [Provider ABC](https://github.com/Qiskit/qiskit/pull/13435)
    * ⏸️ BackendV1
    * ▶️ [`.condition`/`c_if`, `.duration`, and `.unit`](https://github.com/Qiskit/qiskit/pull/13506)
