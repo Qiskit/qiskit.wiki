@@ -76,7 +76,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 # Qiskit 1.4
 
 > [!IMPORTANT]
-> Qiskit 1.4 is the last minor release of 1.* and will stop having bug-fix support not earlier than 6-months after the release of Qiskit 2.0 (around Aug 2025). 1.4 is the transitional release
+> Qiskit 1.4 is the last minor release of 1.* and will stop having bug-fix support not earlier than 6-months after the release of Qiskit 2.0 (around Aug 2025). 1.4 is the transitional release. Therefore, if no deprecation warnings are raised in 1.4, you are ready to move to 2.0.
 
 > :checkered_flag: [1.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/52)
 
