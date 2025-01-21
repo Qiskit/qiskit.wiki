@@ -53,19 +53,23 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 > :checkered_flag: [2.0.0 milestone](https://github.com/Qiskit/qiskit/milestone/61)
 
- - ▶️ Migrate the remaining core data model for circuits to Rust
- - Enable creating a circuit from Rust without Python interpreter.
+ - ▶️ (Migrate the remaining core data model for circuits to Rust)[https://github.com/Qiskit/qiskit/issues/13264] 
+ - ❕ Enable creating a circuit from Rust without Python interpreter
+   - ❗⚠️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
  - Add C FFI to Qiskit with interface to construct observables from compiled languages
+   - ‼️ [Sparse Observable C API](https://github.com/Qiskit/qiskit/pull/13694)
  - Add option to build Qiskit C FFI as a standalone dynamic library
  - ‼️ Add support for deferred timing of dynamic circuits
  - Annotated boxes in circuits
    - ‼️ Support boxes
-   - ❕ Support annotation in boxes
+   - ❗ Support annotation in boxes
  - Work on improving runtime efficiency of transpiler
  - Better layout/routing algorithms for modular hardware with high error links
- - OpenQASM exporters in Rust: [QASM3](https://github.com/Qiskit/qiskit/issues/13145)
+ - ❕OpenQASM exporters in Rust:
+   - ⏸️ [QASM3](https://github.com/Qiskit/qiskit/issues/13145)
+   - ⏸️ QASM2
  - [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
- - ‼️ ▶️ [Removal of deprecated code in 1.*](https://github.com/Qiskit/qiskit/issues/13699)
+ - ‼️▶️ [Removal of deprecated code in 1.*](https://github.com/Qiskit/qiskit/issues/13699)
 
 # Qiskit 1.4
 
