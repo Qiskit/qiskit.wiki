@@ -76,6 +76,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
  - No new features
  - Minimal deprecation warnings for 2.0 removals and API changes
+ - (Some deprecation warnings were _pending_ and are going to be moved as `DeprecationWarning`s)[https://github.com/Qiskit/qiskit/issues/13589] 
 
 # Qiskit 1.3
 
