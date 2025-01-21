@@ -60,18 +60,12 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - ‼️ Add support for deferred timing of dynamic circuits
  - Annotated boxes in circuits
    - ‼️ Support boxes
-   - :grey_exclamation: Support annotation in boxes
+   - ❕ Support annotation in boxes
  - Work on improving runtime efficiency of transpiler
  - Better layout/routing algorithms for modular hardware with high error links
  - OpenQASM exporters in Rust: [QASM3](https://github.com/Qiskit/qiskit/issues/13145)
  - [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
- - ‼️ ▶️ Removal of deprecated code in 1.*:
-   * ⏸️ [pulse](https://github.com/Qiskit/qiskit/issues/13662)
-   * ▶️ [Provider ABC](https://github.com/Qiskit/qiskit/pull/13435)
-   * ⏸️ BackendV1
-   * ▶️ [`.condition`/`c_if`, `.duration`, and `.unit`](https://github.com/Qiskit/qiskit/pull/13506)
-   * qobj
-   * extraneous circuit model attributes
+ - ‼️ ▶️ [Removal of deprecated code in 1.*](https://github.com/Qiskit/qiskit/issues/13699)
 
 # Qiskit 1.4
 
