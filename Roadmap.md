@@ -9,7 +9,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 **Priority:**   
 :bangbang: This item is very important for this release.  
 :exclamation: Would be great if this item makes it in.  
-:grey_exclamation: This is a nice-to-have.   
+:heavy_heart_exclamation: This is a nice-to-have.   
 
 **Status:**  
 :pause_button: Not yet started.  
@@ -45,6 +45,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * Target representation
    * Transpiler function (to compile circuits for target)
  - Expand the target to better support next generation of quantum hardware
+ - Better layout/routing algorithms for modular hardware with high error links
  - Work on improving runtime efficiency of transpiler
 
 </details>
@@ -53,22 +54,18 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 > :checkered_flag: [2.0.0 milestone](https://github.com/Qiskit/qiskit/milestone/61)
 
- - ▶️ (Migrate the remaining core data model for circuits to Rust)[https://github.com/Qiskit/qiskit/issues/13264] 
- - ❕ Enable creating a circuit from Rust without Python interpreter
+ - ▶️ [Migrate the remaining core data model for circuits to Rust](https://github.com/Qiskit/qiskit/issues/13264) 
+ - ❗ Initial support to build Qiskit C FFI as a standalone dynamic library
    - ❗⚠️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
- - Add C FFI to Qiskit with interface to construct observables from compiled languages
-   - ‼️ [Sparse Observable C API](https://github.com/Qiskit/qiskit/pull/13694)
- - Add option to build Qiskit C FFI as a standalone dynamic library
- - ‼️ Add support for deferred timing of dynamic circuits
+   - ‼️▶️ [Sparse Observable C API](https://github.com/Qiskit/qiskit/pull/13694)
+ - ‼️⏸️ Add structures to support deferred timing of dynamic circuits
  - Annotated boxes in circuits
-   - ‼️ Support boxes
-   - ❗ Support annotation in boxes
- - Work on improving runtime efficiency of transpiler
- - Better layout/routing algorithms for modular hardware with high error links
- - ❕OpenQASM exporters in Rust:
-   - ⏸️ [QASM3](https://github.com/Qiskit/qiskit/issues/13145)
+   - ‼️▶️ Support boxes
+   - ❗⚠️ Support annotation in boxes
+ - ❣️ OpenQASM exporters in Rust:
+   - ⚠️ [QASM3](https://github.com/Qiskit/qiskit/pull/13666)
    - ⏸️ QASM2
- - [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
+ - ❣️⚠️ [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
  - ‼️▶️ [Removal of deprecated code in 1.*](https://github.com/Qiskit/qiskit/issues/13699)
 
 # Qiskit 1.4
