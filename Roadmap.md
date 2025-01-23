@@ -55,8 +55,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > :checkered_flag: [2.0.0 milestone](https://github.com/Qiskit/qiskit/milestone/61)
 
  - ‼️ Initial support to build Qiskit C FFI as a standalone dynamic library
-  - ▶️ [Migrate the remaining core data model for circuits to Rust](https://github.com/Qiskit/qiskit/issues/13264) 
-  - ❗▶️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
+   - ▶️ [Migrate the remaining core data model for circuits to Rust](https://github.com/Qiskit/qiskit/issues/13264) 
+   - ❗▶️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
    - ‼️▶️ [Sparse Observable C API](https://github.com/Qiskit/qiskit/pull/13694)
  - ‼️⏸️ Add structures to support deferred timing of dynamic circuits
  - Annotated boxes in circuits
