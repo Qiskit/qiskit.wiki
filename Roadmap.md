@@ -62,6 +62,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - Annotated boxes in circuits
    - ‼️▶️ Support boxes
    - ❗⚠️ Support annotation in boxes
+ - ❣️▶️ Improvements in synthesis with fractional gates
  - ❣️ OpenQASM exporters in Rust:
    - ⚠️ [QASM3](https://github.com/Qiskit/qiskit/pull/13666)
    - ⏸️ QASM2
