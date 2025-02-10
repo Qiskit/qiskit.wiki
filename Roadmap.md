@@ -76,8 +76,9 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 > :checkered_flag: [1.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/52)
 
- - No new features
+ - No significant new features
  - Minimal deprecation warnings for 2.0 removals and API changes
+ - [`QuantumCircuit.estimate_duration()` to compute the estimated duration of a scheduled circuit and replace the deprecated `QuantumCircuit.duration` attribute](https://github.com/Qiskit/qiskit/pull/13783/).
  - [The `PendingDeprecationWarning`s in the circuit library are promoted to `DeprecationWarning`s](https://github.com/Qiskit/qiskit/issues/13589)
 
 # Qiskit 1.3
