@@ -46,7 +46,10 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * Transpiler function (to compile circuits for target)
  - Expand the target to better support next generation of quantum hardware
  - Better layout/routing algorithms for modular hardware with high error links
- - Work on improving runtime efficiency of transpiler
+ - OpenQASM exporters in Rust:
+   - [QASM3](https://github.com/Qiskit/qiskit/pull/13666)
+   - QASM2
+ - [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
 
 </details>
 
@@ -63,10 +66,6 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    - ‼️▶️ Support boxes
    - ❗⚠️ Support annotation in boxes
  - ❣️▶️ Improvements in synthesis with fractional gates
- - ❣️ OpenQASM exporters in Rust:
-   - ⚠️ [QASM3](https://github.com/Qiskit/qiskit/pull/13666)
-   - ⏸️ QASM2
- - ❣️⚠️ [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
  - ‼️▶️ [Removal of deprecated code in 1.*](https://github.com/Qiskit/qiskit/issues/13699)
 
 # Qiskit 1.4
