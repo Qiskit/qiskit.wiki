@@ -62,9 +62,11 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    - ▶️ [Migrate the remaining core data model for circuits to Rust](https://github.com/Qiskit/qiskit/issues/13264) 
    - ❗▶️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
    - ‼️▶️ [Sparse Observable C API](https://github.com/Qiskit/qiskit/pull/13694)
- - ‼️⏸️ Add structures to support deferred timing of dynamic circuits
- - ‼️▶️ Initial support for boxes in circuits
- - ❣️▶️ Improvements in synthesis with fractional gates
+ - ‼️▶️ Add structures to support deferred timing of dynamic circuits
+   - [Add QASM3 stretch operation](https://github.com/Qiskit/qiskit/issues/13279)
+   - [Initial support for `stretch` operations](https://github.com/Qiskit/qiskit/pull/13832) 
+ - ‼️▶️ [Initial support for boxes in circuits](https://github.com/Qiskit/qiskit/pull/13869)
+ - ❣️✅ [Improvements in synthesis with fractional gates](https://github.com/Qiskit/qiskit/pull/13568)
  - ‼️▶️ [Removal of deprecated code in 1.*](https://github.com/Qiskit/qiskit/issues/13699)
 
 # Qiskit 1.4
