@@ -50,6 +50,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    - [QASM3](https://github.com/Qiskit/qiskit/pull/13666)
    - QASM2
  - [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
+ - Support annotation in boxes
 
 </details>
 
@@ -62,9 +63,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    - ❗▶️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
    - ‼️▶️ [Sparse Observable C API](https://github.com/Qiskit/qiskit/pull/13694)
  - ‼️⏸️ Add structures to support deferred timing of dynamic circuits
- - Annotated boxes in circuits
-   - ‼️▶️ Support boxes
-   - ❗⚠️ Support annotation in boxes
+ - ‼️▶️ Initial support for boxes in circuits
  - ❣️▶️ Improvements in synthesis with fractional gates
  - ‼️▶️ [Removal of deprecated code in 1.*](https://github.com/Qiskit/qiskit/issues/13699)
 
