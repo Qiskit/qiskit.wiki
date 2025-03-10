@@ -44,6 +44,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * [Circuit construction with standard gates](https://github.com/Qiskit/qiskit/issues/13276) 
    * Target representation
    * Transpiler function (to compile circuits for target)
+   * ▶️ [Migrate the remaining core data model for circuits to Rust](https://github.com/Qiskit/qiskit/issues/13264) 
+   *❗▶️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
  - Expand the target to better support next generation of quantum hardware
  - Better layout/routing algorithms for modular hardware with high error links
  - OpenQASM exporters in Rust:
@@ -59,15 +61,13 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > :checkered_flag: [2.0.0 milestone](https://github.com/Qiskit/qiskit/milestone/61)
 
  - ‼️ Initial support to build Qiskit C FFI as a standalone dynamic library
-   - ▶️ [Migrate the remaining core data model for circuits to Rust](https://github.com/Qiskit/qiskit/issues/13264) 
-   - ❗▶️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
-   - ‼️▶️ [Sparse Observable C API](https://github.com/Qiskit/qiskit/pull/13694)
- - ‼️▶️ Add structures to support deferred timing of dynamic circuits
+   - ‼️✅ [Sparse Observable C API](https://github.com/Qiskit/qiskit/pull/13694)
+ - ‼️✅ Add structures to support deferred timing of dynamic circuits
    - [Add QASM3 stretch operation](https://github.com/Qiskit/qiskit/issues/13279)
    - [Initial support for `stretch` operations](https://github.com/Qiskit/qiskit/pull/13832) 
- - ‼️▶️ [Initial support for boxes in circuits](https://github.com/Qiskit/qiskit/pull/13869)
+ - ‼️✅ [Initial support for boxes in circuits](https://github.com/Qiskit/qiskit/pull/13869)
  - ❣️✅ [Improvements in synthesis with fractional gates](https://github.com/Qiskit/qiskit/pull/13568)
- - ‼️▶️ [Removal of deprecated code in 1.*](https://github.com/Qiskit/qiskit/issues/13699)
+ - ‼️✅ [Removal of deprecated code in 1.*](https://github.com/Qiskit/qiskit/issues/13699)
 
 # Qiskit 1.4
 
