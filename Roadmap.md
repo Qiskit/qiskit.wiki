@@ -35,6 +35,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - Work on improving runtime efficiency of transpiler
  - Improved infrastructure for context aware synthesis
  - Compilation of circuits + observables
+</details>
 
 # Qiskit 2.1
 
@@ -44,8 +45,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * [Circuit construction with standard gates](https://github.com/Qiskit/qiskit/issues/13276) 
    * Target representation
    * Transpiler function (to compile circuits for target)
-   * ▶️ [Migrate the remaining core data model for circuits to Rust](https://github.com/Qiskit/qiskit/issues/13264) 
-   *❗▶️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
+   * ▶️ [Migrate the remaining core data model for circuits to Rust](https://github.com/Qiskit/qiskit/issues/13264)
+   * ❗▶️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
  - Expand the target to better support next generation of quantum hardware
  - Better layout/routing algorithms for modular hardware with high error links
  - OpenQASM exporters in Rust:
@@ -53,8 +54,6 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    - QASM2
  - [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
  - Support annotation in boxes
-
-</details>
 
 # Qiskit 2.0
 
