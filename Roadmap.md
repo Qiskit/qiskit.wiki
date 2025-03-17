@@ -71,23 +71,12 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 # Qiskit 1.4
 
 > [!IMPORTANT]
-> Qiskit 1.4 is the last minor release of 1.* and will stop having bug-fix support not earlier than 6-months after the release of Qiskit 2.0 (around Aug 2025). 1.4 is the transitional release. Therefore, if no deprecation warnings are raised in 1.4, you are probably ready to move to 2.0.
-
-> :checkered_flag: [1.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/52)
+> Qiskit 1.4 is the last minor release of 1.*. As such, it has extended support and will stop having bug-fix support not earlier than 6-months after the release of Qiskit 2.0 (around Sep 2025). 1.4 is the transitional release. Therefore, if no deprecation warnings are raised in 1.4, you are probably ready to move to 2.0.
 
  - No significant new features
  - Minimal deprecation warnings for 2.0 removals and API changes
  - [`QuantumCircuit.estimate_duration()` to compute the estimated duration of a scheduled circuit and replace the deprecated `QuantumCircuit.duration` attribute](https://github.com/Qiskit/qiskit/pull/13783/).
  - [The `PendingDeprecationWarning`s in the circuit library are promoted to `DeprecationWarning`s](https://github.com/Qiskit/qiskit/issues/13589)
-
-# Qiskit 1.3
-
-> [!IMPORTANT]  
-> Qiskit [1.3.0](https://github.com/Qiskit/qiskit/milestone/51) (released on Nov 28, 2024) is **the latest stable version of Qiskit**.  
-
- - Most transpiler passes in Rust
- - Oxidized synthesis library
- - Circuit library generators in Rust
 
 <details>
   <summary>Show unmaintained releases</summary>
@@ -98,10 +87,18 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 ---
 
+# Qiskit 1.3
+
+> [!IMPORTANT]  
+> Qiskit 1.3 (released on Nov 28, 2024) was superseded by Qiskit 1.4 (released on Feb 21, 2025), which is fully backward-compatible. Moving to the latest Qiskit 1.* version is highly encouraged.   
+
+ - Most transpiler passes in Rust
+ - Oxidized synthesis library
+ - Circuit library generators in Rust
 
 # Qiskit 1.2  
 
-> Qiskit [1.2](https://github.com/Qiskit/qiskit/milestone/50) (released on Aug 15, 2024) was superseded by Qiskit 1.3 (released on Nov 28, 2024), which is fully backward-compatible. Moving to the latest Qiskit 1.* version is highly encouraged.  
+> Qiskit 1.2 (released on Aug 15, 2024) was superseded by Qiskit 1.3 (released on Nov 28, 2024), which is fully backward-compatible. Moving to the latest Qiskit 1.* version is highly encouraged.  
 
  - Rust representation of Quantum Circuits
  - 10x faster circuit construction with standard gates
