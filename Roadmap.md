@@ -94,7 +94,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 ---
 
-**These Qiskit versions are unmaintained**. This means that if a bug or issue is found in these versions, they will not be updated, and the recommended action is to upgrade to a maintained version.  
+**These Qiskit versions are unmaintained**. This means that if a bug or issue is found in these versions, they **will not be updated**, and the **recommended action is to upgrade** to a maintained version.  
 
 ---
 
