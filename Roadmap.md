@@ -44,16 +44,20 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - Expand C FFI to include:
    * [Circuit construction with standard gates](https://github.com/Qiskit/qiskit/issues/13276) 
    * Target representation
-   * Transpiler function (to compile circuits for target)
-   * ▶️ [Migrate the remaining core data model for circuits to Rust](https://github.com/Qiskit/qiskit/issues/13264)
-   * ❗▶️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
+   * ‼️ Transpiler function (to compile circuits for target in a python-free manner)
+ - ▶️ [Migrate the remaining core data model for circuits to Rust](https://github.com/Qiskit/qiskit/issues/13264)
+   * ‼️▶️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
  - Expand the target to better support next generation of quantum hardware
  - Better layout/routing algorithms for modular hardware with high error links
- - OpenQASM exporters in Rust:
+ - ❣️ OpenQASM exporters in Rust:
    - [QASM3](https://github.com/Qiskit/qiskit/pull/13666)
    - QASM2
  - [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
- - Support annotation in boxes
+ - ❗Support annotation in boxes
+ - Improvements in the runtime performance and transpilation results:
+   * [Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
+   * New SABRE routing heuristics
+ - ❣️ [Pending deprecations from circuit library should move to deprecations](https://github.com/Qiskit/qiskit/pull/13604)
 
 # Qiskit 2.0
 
