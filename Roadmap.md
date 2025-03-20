@@ -47,8 +47,9 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * ‼️ Transpiler function (to compile circuits for target in a python-free manner)
  - ▶️ [Migrate the remaining core data model for circuits to Rust](https://github.com/Qiskit/qiskit/issues/13264)
    * ‼️▶️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
- - Expand the target to better support next generation of quantum hardware
- - Better layout/routing algorithms for modular hardware with high error links
+ - Better support next generation of quantum hardware:  
+   * [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
+   * Better layout/routing algorithms for modular hardware with high error links
  - ❣️ OpenQASM exporters in Rust:
    - [QASM3](https://github.com/Qiskit/qiskit/pull/13666)
    - QASM2
