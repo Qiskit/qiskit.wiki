@@ -54,7 +54,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    - [QASM3](https://github.com/Qiskit/qiskit/pull/13666)
    - QASM2
  - [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
- - ❗Support annotation in boxes
+ - ❗ [Support annotation in boxes](https://github.com/Qiskit/qiskit/issues/13773)
  - Improvements in the runtime performance and transpilation results:
    * [Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
    * New SABRE routing heuristics
