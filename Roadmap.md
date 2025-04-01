@@ -94,7 +94,6 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 1.3
 
-> [!IMPORTANT]  
 > Qiskit 1.3 (released on Nov 28, 2024) was superseded by Qiskit 1.4 (released on Feb 21, 2025), which is fully backward-compatible. Moving to the latest Qiskit 1.* version is highly encouraged.   
 
  - Most transpiler passes in Rust
