@@ -59,6 +59,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * [Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
    * New SABRE routing heuristics
  - ❣️ [Pending deprecations from circuit library should move to deprecations](https://github.com/Qiskit/qiskit/pull/13604)
+ - ❣️ [Initial work for improving ObservablesArray ergonomics](https://github.com/Qiskit/qiskit/issues/14129)
 
 # Qiskit 2.0
 
