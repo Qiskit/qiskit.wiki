@@ -27,6 +27,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - Work on improving runtime efficiency of transpiler
  - Support for synthesis floor planning of abstract blocks
 
+</details>
+
 # Qiskit 2.2
 
 > :checkered_flag: [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77)
@@ -34,32 +36,32 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - Expand C FFI to include:
    * Nested gate definitions
    * Individual transpiler passes
+   * ▶️[Transpiler function](https://github.com/Qiskit/qiskit/issues/14245)
  - Work on improving runtime efficiency of transpiler
  - Improved infrastructure for context aware synthesis
  - Compilation of circuits + observables
-</details>
 
 # Qiskit 2.1
 
 > :checkered_flag: [2.1.0 milestone](https://github.com/Qiskit/qiskit/milestone/71)
 
- - Expand C FFI to include:
-   * [Circuit construction with standard gates](https://github.com/Qiskit/qiskit/issues/13276) 
-   * Target representation
-   * ‼️ Transpiler function (to compile circuits for target in a python-free manner)
+ - ‼️Expand C FFI to include:
+   * ▶️[Circuit construction with standard gates](https://github.com/Qiskit/qiskit/issues/13276) 
+   * ▶️[Target construction and interaction](https://github.com/Qiskit/qiskit/issues/14241)
  - ▶️ [Migrate the remaining core data model for circuits to Rust](https://github.com/Qiskit/qiskit/issues/13264)
    * ‼️▶️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
- - Better support next generation of quantum hardware:  
+ - ❗Better support next generation of quantum hardware:  
    * [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
    * Better layout/routing algorithms for modular hardware with high error links
- - ❣️ OpenQASM exporters in Rust:
-   - [QASM3](https://github.com/Qiskit/qiskit/pull/13666)
-   - QASM2
- - [QPY support in Rust](https://github.com/Qiskit/qiskit/issues/13131)
+   * ▶️[Easier compilation to discrete basis sets](https://github.com/Qiskit/qiskit/issues/13695)
+ - ❣️[OpenQASM 3 exporters in Rust](https://github.com/Qiskit/qiskit/issues/13145)
+ - ❗[QPY serialization in Rust](https://github.com/Qiskit/qiskit/issues/13131)
  - ‼️▶️ [Support annotation in boxes](https://github.com/Qiskit/qiskit/issues/13773)
- - Improvements in the runtime performance and transpilation results:
-   * ❗[Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
-   * New SABRE routing heuristics
+ - ❗Improvements in the runtime performance and transpilation results:
+   * [Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
+   * [New SABRE routing heuristics](https://github.com/Qiskit/qiskit/pull/13016)
+ - Improve support for dynamic circuits
+   * ❣️(Implement unary negation operator for Expr)[../../issues/13966]
  - ❣️▶️ [Pending deprecations from circuit library should move to deprecations](https://github.com/Qiskit/qiskit/pull/13604)
  - ❣️ [Initial work for improving ObservablesArray ergonomics](https://github.com/Qiskit/qiskit/issues/14129)
 
