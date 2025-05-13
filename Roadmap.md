@@ -61,7 +61,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * [Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
    * [New SABRE routing heuristics](https://github.com/Qiskit/qiskit/pull/13016)
  - Improve support for dynamic circuits
-   * ❣️[Implement unary negation operator for Expr](../../issues/13966)
+   * ❣️[Implement unary negation operator for Expr](../issues/13966)
  - ❣️▶️ [Pending deprecations from circuit library should move to deprecations](https://github.com/Qiskit/qiskit/pull/13604)
  - ❣️ [Initial work for improving ObservablesArray ergonomics](https://github.com/Qiskit/qiskit/issues/14129)
 
