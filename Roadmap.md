@@ -29,6 +29,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.2
 
+> :checkered_flag: [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77)
+
  - Expand C FFI to include:
    * Nested gate definitions
    * Individual transpiler passes
