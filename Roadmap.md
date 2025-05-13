@@ -52,7 +52,6 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * ‼️▶️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
  - ❗Better support next generation of quantum hardware:  
    * [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
-   * Better layout/routing algorithms for modular hardware with high error links
    * ▶️[Easier compilation to discrete basis sets](https://github.com/Qiskit/qiskit/issues/13695)
  - ❣️[OpenQASM 3 exporters in Rust](https://github.com/Qiskit/qiskit/issues/13145)
  - ❗[QPY serialization in Rust](https://github.com/Qiskit/qiskit/issues/13131)
