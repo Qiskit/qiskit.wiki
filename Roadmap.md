@@ -49,7 +49,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * ✅ [Circuit construction with standard gates](https://github.com/Qiskit/qiskit/issues/13276) 
    * ▶️ [Target construction and interaction](https://github.com/Qiskit/qiskit/issues/14241) [PR](https://github.com/Qiskit/qiskit/pull/14248)
  - ▶️ [Migrate the remaining core data model for circuits to Rust](https://github.com/Qiskit/qiskit/issues/13264)
-   * ‼️▶️ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
+   * ‼️✅ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
  - ❗Better support next generation of quantum hardware:  
    * [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
    * ✅ [Easier compilation to discrete basis sets](../issues/13695)
@@ -60,9 +60,9 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * ▶️[Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
    * ⚠️[New SABRE routing heuristics](https://github.com/Qiskit/qiskit/pull/13016)
  - Improve support for dynamic circuits
-   * ❣️[Implement unary negation operator for Expr](../issues/13966)
+   * ❣️:pause_button: [Implement unary negation operator for Expr](../issues/13966)
  - ❣️▶️ [Pending deprecations from circuit library should move to deprecations](https://github.com/Qiskit/qiskit/pull/13604)
- - ❣️▶️ [Initial work for improving ObservablesArray ergonomics](https://github.com/Qiskit/qiskit/issues/14129)
+ - ❣️✅ [Initial work for improving ObservablesArray ergonomics](https://github.com/Qiskit/qiskit/issues/14129)
 
 # Qiskit 2.0
 
