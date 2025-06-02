@@ -53,15 +53,15 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - ❗Better support next generation of quantum hardware:  
    * [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
    * ✅ [Easier compilation to discrete basis sets](../issues/13695)
- - ❗⚠️ [OpenQASM 3 exporters in Rust](https://github.com/Qiskit/qiskit/issues/13145)
+ - ❗✅ [OpenQASM 3 exporters in Rust](https://github.com/Qiskit/qiskit/issues/13145)
  - ❗▶️ [QPY serialization in Rust](https://github.com/Qiskit/qiskit/issues/13131)
  - ‼️▶️ [Support annotation in boxes](https://github.com/Qiskit/qiskit/issues/13773)
  - ❗Improvements in the runtime performance and transpilation results:
    * ▶️[Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
    * ⚠️[New SABRE routing heuristics](https://github.com/Qiskit/qiskit/pull/13016)
  - Improve support for dynamic circuits
-   * ❣️:pause_button: [Implement unary negation operator for Expr](../issues/13966)
- - ❣️▶️ [Pending deprecations from circuit library should move to deprecations](https://github.com/Qiskit/qiskit/pull/13604)
+   * ❣️⏸️ [Implement unary negation operator for Expr](../issues/13966)
+ - ❣️✅ [Pending deprecations from circuit library should move to deprecations](https://github.com/Qiskit/qiskit/pull/13604)
  - ❣️✅ [Initial work for improving ObservablesArray ergonomics](https://github.com/Qiskit/qiskit/issues/14129)
 
 # Qiskit 2.0
