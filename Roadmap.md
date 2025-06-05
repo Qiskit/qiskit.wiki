@@ -37,9 +37,15 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * Nested gate definitions
    * Individual transpiler passes
    * ▶️[Transpiler function](https://github.com/Qiskit/qiskit/issues/14245)
- - Work on improving runtime efficiency of transpiler
+ - Keep oxidizing transpiler passes
  - Improved infrastructure for context aware synthesis
  - Compilation of circuits + observables
+ - Improve support for dynamic circuits
+   * ❣️⏸️ [Implement unary negation operator for Expr](../issues/13966)
+ - DD with streach
+ - Control flow in Rust 
+ - ❗▶️ [QPY serialization in Rust](https://github.com/Qiskit/qiskit/issues/13131)
+
 
 # Qiskit 2.1
 
@@ -47,20 +53,15 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
  - ‼️Expand C FFI to include:
    * ✅ [Circuit construction with standard gates](https://github.com/Qiskit/qiskit/issues/13276) 
-   * ▶️ [Target construction and interaction](https://github.com/Qiskit/qiskit/issues/14241) [PR](https://github.com/Qiskit/qiskit/pull/14248)
- - ▶️ [Migrate the remaining core data model for circuits to Rust](https://github.com/Qiskit/qiskit/issues/13264)
-   * ‼️✅ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
+   * ✅ [Target construction and interaction](https://github.com/Qiskit/qiskit/issues/14241) [PR](https://github.com/Qiskit/qiskit/pull/14248)
+ - ‼️✅ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
  - ❗Better support next generation of quantum hardware:  
    * [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
    * ✅ [Easier compilation to discrete basis sets](../issues/13695)
  - ❗✅ [OpenQASM 3 exporters in Rust](https://github.com/Qiskit/qiskit/issues/13145)
- - ❗▶️ [QPY serialization in Rust](https://github.com/Qiskit/qiskit/issues/13131)
- - ‼️▶️ [Support annotation in boxes](https://github.com/Qiskit/qiskit/issues/13773)
+ - ‼️✅ [Support annotations in boxes](https://github.com/Qiskit/qiskit/issues/13773)
  - ❗Improvements in the runtime performance and transpilation results:
-   * ▶️[Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
-   * ⚠️[New SABRE routing heuristics](https://github.com/Qiskit/qiskit/pull/13016)
- - Improve support for dynamic circuits
-   * ❣️⏸️ [Implement unary negation operator for Expr](../issues/13966)
+   * ✅[Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
  - ❣️✅ [Pending deprecations from circuit library should move to deprecations](https://github.com/Qiskit/qiskit/pull/13604)
  - ❣️✅ [Initial work for improving ObservablesArray ergonomics](https://github.com/Qiskit/qiskit/issues/14129)
 
