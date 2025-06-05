@@ -45,6 +45,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - DD with stretch
  - Control flow in Rust 
  - ❗▶️ [QPY serialization in Rust](https://github.com/Qiskit/qiskit/issues/13131)
+ - ❣️ Projected measurements
 
 
 # Qiskit 2.1
