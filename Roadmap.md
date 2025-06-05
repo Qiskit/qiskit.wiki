@@ -34,17 +34,18 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > :checkered_flag: [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77)
 
  - Expand C FFI to include:
-   * Nested gate definitions
    * Individual transpiler passes
-   * ▶️[Transpiler function](https://github.com/Qiskit/qiskit/issues/14245)
- - Keep oxidizing transpiler passes
+   * ▶️ [Transpiler function](https://github.com/Qiskit/qiskit/issues/14245)
+   * Initial support for custom gates
+   * DAG circuit
+ - Keep oxidizing:
+   * transpiler passes
+   * control flow
+   * [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
  - Improved infrastructure for context aware synthesis
  - Compilation of circuits + observables
- - Improve support for dynamic circuits
-   * ❣️⏸️ [Implement unary negation operator for Expr](../issues/13966)
+ - ❣️⏸️ [Implement unary negation operator for Expr](../issues/13966)
  - DD with stretch
- - Control flow in Rust 
- - ❗▶️ [QPY serialization in Rust](https://github.com/Qiskit/qiskit/issues/13131)
  - ❣️ Projected measurements
 
 
