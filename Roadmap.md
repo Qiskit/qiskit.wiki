@@ -42,7 +42,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - Compilation of circuits + observables
  - Improve support for dynamic circuits
    * ❣️⏸️ [Implement unary negation operator for Expr](../issues/13966)
- - DD with streach
+ - DD with stretch
  - Control flow in Rust 
  - ❗▶️ [QPY serialization in Rust](https://github.com/Qiskit/qiskit/issues/13131)
 
