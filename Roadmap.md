@@ -47,6 +47,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - ❣️⏸️ [Implement unary negation operator for Expr](../issues/13966)
  - DD with stretch
  - ❣️ Projected measurements
+ - [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
+
 
 
 # Qiskit 2.1
@@ -57,9 +59,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * ✅ [Circuit construction with standard gates](https://github.com/Qiskit/qiskit/issues/13276) 
    * ✅ [Target construction and interaction](https://github.com/Qiskit/qiskit/issues/14241) [PR](https://github.com/Qiskit/qiskit/pull/14248)
  - ‼️✅ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
- - ❗Better support next generation of quantum hardware:  
-   * [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
-   * ✅ [Easier compilation to discrete basis sets](../issues/13695)
+ - ❗✅ [Easier compilation to discrete basis sets](../issues/13695)
  - ❗✅ [OpenQASM 3 exporters in Rust](https://github.com/Qiskit/qiskit/issues/13145)
  - ‼️✅ [Support annotations in boxes](https://github.com/Qiskit/qiskit/issues/13773)
  - ❗✅[Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
