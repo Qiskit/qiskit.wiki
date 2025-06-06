@@ -57,18 +57,21 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
  - ‼️Expand C FFI to include:
    * ✅ [Circuit construction with standard gates](https://github.com/Qiskit/qiskit/issues/13276) 
-   * ✅ [Target construction and interaction](https://github.com/Qiskit/qiskit/issues/14241) [PR](https://github.com/Qiskit/qiskit/pull/14248)
+   * ✅ [Target construction and interaction](https://github.com/Qiskit/qiskit/issues/14241)
  - ‼️✅ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
+ - ‼️✅ [Support annotations in boxes](https://github.com/Qiskit/qiskit/issues/13773)
  - ❗✅ [Easier compilation to discrete basis sets](../issues/13695)
  - ❗✅ [OpenQASM 3 exporters in Rust](https://github.com/Qiskit/qiskit/issues/13145)
- - ‼️✅ [Support annotations in boxes](https://github.com/Qiskit/qiskit/issues/13773)
- - ❗✅[Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
+ - ❗✅ [Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
+ - ❣️✅ [Clifford+T transpilation](https://github.com/Qiskit/qiskit/issues/13695)
  - ❣️✅ [Pending deprecations from circuit library should move to deprecations](https://github.com/Qiskit/qiskit/pull/13604)
  - ❣️✅ [Initial work for improving ObservablesArray ergonomics](https://github.com/Qiskit/qiskit/issues/14129)
 
 # Qiskit 2.0
 
-> :checkered_flag: [2.0.0 milestone](https://github.com/Qiskit/qiskit/milestone/61)
+> ✨ [Technical release summary](https://www.ibm.com/quantum/blog/qiskit-2-0-release-summary)  
+> 📝 [Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/2.0)  
+> 🏁 [2.0.0 milestone](https://github.com/Qiskit/qiskit/milestone/61)  
 
  - ‼️ Initial support to build Qiskit C FFI as a standalone dynamic library
    - ‼️✅ [Sparse Observable C API](https://github.com/Qiskit/qiskit/pull/13694)
