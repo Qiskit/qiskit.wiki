@@ -84,8 +84,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 1.4
 
-> 📝 [Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/1.4)
-> 🏁 [1.4.4 milestone](https://github.com/Qiskit/qiskit/milestone/79)  
+> 📝 [Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/1.4)  
+> 🏁 [1.4.4 milestone](https://github.com/Qiskit/qiskit/milestone/79) - coming  
 > 🏁 [1.4.3 milestone](https://github.com/Qiskit/qiskit/milestone/75)  
 > 🏁 [1.4.1 milestone](https://github.com/Qiskit/qiskit/milestone/74)  
 > 🏁 [1.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/52)  
