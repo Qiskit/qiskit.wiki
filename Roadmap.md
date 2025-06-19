@@ -21,6 +21,9 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 <details>
   <summary>Long-term Releases</summary>
 
+# Qiskit 3.0
+ - Compilation of circuits + observables
+
 # Qiskit 2.3
 
  - Add C FFI for building custom transpiler passes
@@ -34,20 +37,18 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > :checkered_flag: [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77)
 
  - Expand C FFI to include:
-   * Individual transpiler passes
-   * ▶️ [Transpiler function](https://github.com/Qiskit/qiskit/issues/14245)
-   * Initial support for custom gates
-   * DAG circuit
+   * Initial work on individual transpiler passes
+   * ▶️:bangbang: [Transpiler function](https://github.com/Qiskit/qiskit/issues/14245)
+   * ❣️Initial support for custom gates
+   <!-- * Get a DAG circuit pointer -->
  - Keep oxidizing:
-   * transpiler passes
-   * control flow
-   * [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
- - Improved infrastructure for context aware synthesis
- - Compilation of circuits + observables
- - ❣️⏸️ [Implement unary negation operator for Expr](../issues/13966)
- - DD with stretch
- - ❣️ Projected measurements
- - [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
+   * :exclamation: Continue moving transpiler passes
+   * [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
+   * [Parameter classes](https://github.com/Qiskit/qiskit/pull/14207)
+   * ❣️ :exclamation: [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
+ - Improved infrastructure for ancilla-aware synthesis
+ - :bangbang: DD with stretch
+ - :bangbang: [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
 
 
 
