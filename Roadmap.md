@@ -47,7 +47,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * [Parameter classes](https://github.com/Qiskit/qiskit/pull/14207)
    * ❗[QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
  - Improved infrastructure for ancilla-aware synthesis
- - ‼️Dynamic Decoupling with stretch
+ - ‼️Dynamical Decoupling with stretch
  - ‼️[Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
 
 
