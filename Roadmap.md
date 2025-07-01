@@ -36,18 +36,16 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 > :checkered_flag: [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77)
 
- - Expand C FFI to include:
-   * Initial work on individual transpiler passes
-   * ‼️▶️[Transpiler function](https://github.com/Qiskit/qiskit/issues/14245)
-   * ❣️Initial support for custom gates
-   <!-- * Get a DAG circuit pointer -->
+ - ‼️▶️Expand C FFI to include:
+   * [Transpiler function and passes for default opt level](https://github.com/Qiskit/qiskit/issues/14245)
  - Keep oxidizing:
    * ❗Continue moving transpiler passes
    * ❗▶️[Control flow](https://github.com/Qiskit/qiskit/pull/14568)
    * [Parameter classes](https://github.com/Qiskit/qiskit/pull/14207)
    * ❗[QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
- - Improved infrastructure for ancilla-aware synthesis
- - ‼️Dynamical Decoupling with stretch
+ - Working towards building a fault-tolerant transpiler:
+   * ❣️https://github.com/Qiskit/qiskit/issues/14657
+ - Dynamical Decoupling with stretch?
  - ‼️[Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
 
 
