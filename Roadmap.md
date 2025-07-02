@@ -52,7 +52,10 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.1
 
-> :checkered_flag: [2.1.0 milestone](https://github.com/Qiskit/qiskit/milestone/71)
+> ✨ [Technical release summary](https://www.ibm.com/quantum/blog/qiskit-2-1-release-summary)  
+> 📝 [Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/2.1)  
+> :checkered_flag: [2.1.1 milestone](https://github.com/Qiskit/qiskit/milestone/82) - coming  
+> ~:checkered_flag: [2.1.0 milestone](https://github.com/Qiskit/qiskit/milestone/71)~
 
  - ‼️Expand C FFI to include:
    * ✅ [Circuit construction with standard gates](https://github.com/Qiskit/qiskit/issues/13276) 
@@ -66,28 +69,13 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - ❣️✅ [Pending deprecations from circuit library should move to deprecations](https://github.com/Qiskit/qiskit/pull/13604)
  - ❣️✅ [Initial work for improving ObservablesArray ergonomics](https://github.com/Qiskit/qiskit/issues/14129)
 
-# Qiskit 2.0
-
-> ✨ [Technical release summary](https://www.ibm.com/quantum/blog/qiskit-2-0-release-summary)  
-> 📝 [Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/2.0)  
-> 🏁 [2.0.0 milestone](https://github.com/Qiskit/qiskit/milestone/61)  
-
- - ‼️ Initial support to build Qiskit C FFI as a standalone dynamic library
-   - ‼️✅ [Sparse Observable C API](https://github.com/Qiskit/qiskit/pull/13694)
- - ‼️✅ Add structures to support deferred timing of dynamic circuits
-   - [Add QASM3 stretch operation](https://github.com/Qiskit/qiskit/issues/13279)
-   - [Initial support for `stretch` operations](https://github.com/Qiskit/qiskit/pull/13832) 
- - ‼️✅ [Initial support for boxes in circuits](https://github.com/Qiskit/qiskit/pull/13869)
- - ❣️✅ [Improvements in synthesis with fractional gates](https://github.com/Qiskit/qiskit/pull/13568)
- - ‼️✅ [Removal of deprecated code in 1.*](https://github.com/Qiskit/qiskit/issues/13699)
-
 # Qiskit 1.4
 
 > 📝 [Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/1.4)  
 > 🏁 [1.4.4 milestone](https://github.com/Qiskit/qiskit/milestone/79) - coming  
-> 🏁 [1.4.3 milestone](https://github.com/Qiskit/qiskit/milestone/75)  
-> 🏁 [1.4.1 milestone](https://github.com/Qiskit/qiskit/milestone/74)  
-> 🏁 [1.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/52)  
+> 🏁 ~[1.4.3 milestone](https://github.com/Qiskit/qiskit/milestone/75)~  
+> 🏁 ~[1.4.1 milestone](https://github.com/Qiskit/qiskit/milestone/74)~  
+> 🏁 ~[1.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/52)~  
 
 
 > [!IMPORTANT]
@@ -106,6 +94,21 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 **These Qiskit versions are unmaintained**. This means that if a bug or issue is found in these versions, they **will not be updated**, and the **recommended action is to upgrade** to a maintained version.  
 
 ---
+
+
+# Qiskit 2.0
+
+> Qiskit 2.0 (released on Mar 31, 2025) was superseded by Qiskit 2.1 (released on Jun 19, 2025), which is fully backward-compatible. Moving to the latest Qiskit 2.* version is highly encouraged.   
+
+ - Initial support to build Qiskit C FFI as a standalone dynamic library
+   - [Sparse Observable C API](https://github.com/Qiskit/qiskit/pull/13694)
+ - Add structures to support deferred timing of dynamic circuits
+   - [Add QASM3 stretch operation](https://github.com/Qiskit/qiskit/issues/13279)
+   - [Initial support for `stretch` operations](https://github.com/Qiskit/qiskit/pull/13832) 
+ - [Initial support for boxes in circuits](https://github.com/Qiskit/qiskit/pull/13869)
+ - [Improvements in synthesis with fractional gates](https://github.com/Qiskit/qiskit/pull/13568)
+ - [Removal of deprecated code in 1.*](https://github.com/Qiskit/qiskit/issues/13699)
+
 
 # Qiskit 1.3
 
