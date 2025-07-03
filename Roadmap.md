@@ -25,14 +25,16 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - Compilation of circuits + observables
 
 # Qiskit 2.4
-
+<!--
 > [!IMPORTANT]
 > Qiskit 2.4 is the last minor release of 2.* and it has extended support
+-->
 
 > 🏁 [2.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/84)
-
+<!--
 - No new features
 - Probably some minimal last-minute deprecations
+-->
 
 # Qiskit 2.3
 
