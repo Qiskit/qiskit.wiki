@@ -6,14 +6,14 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 <details>
   <summary>Legend</summary>
 
-**Priority:**   
-:bangbang: This item is very important for this release.  
-:exclamation: Would be great if this item makes it in.  
-:heavy_heart_exclamation: This is a nice-to-have.   
+**Priority:**  
+‼️ This item is very important for this release.  
+❗ Would be great if this item makes it in.  
+❣️ This is a nice-to-have.  
 
 **Status:**  
-:pause_button: Not yet started.  
-:arrow_forward: On track. On the right path to make it into the release.  
+⏸️ Not yet started.  
+▶️ On track. On the right path to make it into the release.  
 ⚠️ At risk. There’s a chance this might need to be bumped to the next release.  
 ✅ Done or practically done.  
 </details>
@@ -24,7 +24,19 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 # Qiskit 3.0
  - Compilation of circuits + observables
 
+# Qiskit 2.4
+
+> [!IMPORTANT]
+> Qiskit 2.4 is the last minor release of 2.* and it has extended support
+
+> 🏁 [2.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/84)
+
+- No new features
+- Probably some minimal last-minute deprecations
+
 # Qiskit 2.3
+
+> 🏁 [2.3.0 milestone](https://github.com/Qiskit/qiskit/milestone/83)
 
  - Add C FFI for building custom transpiler passes
  - Work on improving runtime efficiency of transpiler
@@ -34,17 +46,16 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.2
 
-> :checkered_flag: [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77)
+> 🏁 [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77)
 
- - ‼️▶️Expand C FFI to include:
-   * [Transpiler function and passes for default opt level](https://github.com/Qiskit/qiskit/issues/14245)
+ - ‼️▶️ Expand C FFI: [Transpiler function and passes for default opt level](https://github.com/Qiskit/qiskit/issues/14245)
  - Keep oxidizing:
-   * ❗Continue moving transpiler passes
-   * ❗▶️[Control flow](https://github.com/Qiskit/qiskit/pull/14568)
+   * ❗▶️ [Continue moving transpiler passes](https://github.com/Qiskit/qiskit/issues/12208)
+   * ❗▶️ [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
    * [Parameter classes](https://github.com/Qiskit/qiskit/pull/14207)
-   * ❗[QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
+   * ❗▶️ [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
  - Working towards building a fault-tolerant transpiler:
-   * ❣️https://github.com/Qiskit/qiskit/issues/14657
+   * ❣️⏸️ [Implement Litinski transform](https://github.com/Qiskit/qiskit/issues/14657)
  - Dynamical Decoupling with stretch?
  - ‼️[Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
 
@@ -54,8 +65,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 > ✨ [Technical release summary](https://www.ibm.com/quantum/blog/qiskit-2-1-release-summary)  
 > 📝 [Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/2.1)  
-> :checkered_flag: [2.1.1 milestone](https://github.com/Qiskit/qiskit/milestone/82) - coming  
-> ~:checkered_flag: [2.1.0 milestone](https://github.com/Qiskit/qiskit/milestone/71)~
+> 🏁 [2.1.1 milestone](https://github.com/Qiskit/qiskit/milestone/82) - coming  
+> ~🏁 [2.1.0 milestone](https://github.com/Qiskit/qiskit/milestone/71)~
 
  - ‼️Expand C FFI to include:
    * ✅ [Circuit construction with standard gates](https://github.com/Qiskit/qiskit/issues/13276) 
@@ -73,9 +84,9 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 > 📝 [Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/1.4)  
 > 🏁 [1.4.4 milestone](https://github.com/Qiskit/qiskit/milestone/79) - coming  
-> 🏁 ~[1.4.3 milestone](https://github.com/Qiskit/qiskit/milestone/75)~  
-> 🏁 ~[1.4.1 milestone](https://github.com/Qiskit/qiskit/milestone/74)~  
-> 🏁 ~[1.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/52)~  
+> ~🏁 [1.4.3 milestone](https://github.com/Qiskit/qiskit/milestone/75)~  
+> ~🏁 [1.4.1 milestone](https://github.com/Qiskit/qiskit/milestone/74)~  
+> ~🏁 [1.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/52)~  
 
 
 > [!IMPORTANT]
