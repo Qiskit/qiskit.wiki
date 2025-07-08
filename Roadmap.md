@@ -48,6 +48,9 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.2
 
+> [!TIP]
+> The stable release of Qiskit 2.2 is not out yet. However, it is possible to install it from source by running `pip install .` in the directory containing the code from the main branch.
+
 > 🏁 [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77)
 
  - ‼️▶️ Expand C FFI: [Transpiler function and passes for default opt level](https://github.com/Qiskit/qiskit/issues/14245)
