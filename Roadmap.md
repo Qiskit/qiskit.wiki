@@ -70,7 +70,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 > ✨ [Technical release summary](https://www.ibm.com/quantum/blog/qiskit-2-1-release-summary)  
 > 📝 [Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/2.1)  
-> 🏁 [2.1.1 milestone](https://github.com/Qiskit/qiskit/milestone/82) - unreleased  
+> 🏁 [2.1.2 milestone](https://github.com/Qiskit/qiskit/milestone/85) - unreleased  
+> 🏁 [2.1.1 milestone](https://github.com/Qiskit/qiskit/milestone/82)  
 > ~🏁 [2.1.0 milestone](https://github.com/Qiskit/qiskit/milestone/71)~
 
  - ‼️Expand C FFI to include:
