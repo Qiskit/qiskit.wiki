@@ -57,13 +57,12 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - Keep oxidizing:
    * ❗▶️ [Continue moving transpiler passes](https://github.com/Qiskit/qiskit/issues/12208)
    * ❗▶️ [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
-   * [Parameter classes](https://github.com/Qiskit/qiskit/pull/14207)
+   * ✅ Parameter classes [alternative 1](https://github.com/Qiskit/qiskit/pull/14207) [alternative 2](https://github.com/Qiskit/qiskit/pull/14757)~
    * ❗▶️ [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
  - Working towards building a fault-tolerant transpiler:
    * ❣️⏸️ [Implement Litinski transform](https://github.com/Qiskit/qiskit/issues/14657)
  - Dynamical Decoupling with stretch?
  - ‼️[Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
-
 
 
 # Qiskit 2.1
