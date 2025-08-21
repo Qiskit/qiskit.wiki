@@ -57,7 +57,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - Keep oxidizing:
    * ❗▶️ [Continue moving transpiler passes](https://github.com/Qiskit/qiskit/issues/12208)
    * ❗▶️ [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
-   * ✅ Parameter classes [alternative 1](https://github.com/Qiskit/qiskit/pull/14207) [alternative 2](https://github.com/Qiskit/qiskit/pull/14757)~
+   * ✅ Parameter classes ~[alternative 1](https://github.com/Qiskit/qiskit/pull/14207)~ [alternative 2](https://github.com/Qiskit/qiskit/pull/14757)
    * ❗▶️ [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
  - Working towards building a fault-tolerant transpiler:
    * ❣️⏸️ [Implement Litinski transform](https://github.com/Qiskit/qiskit/issues/14657)
@@ -69,8 +69,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 > ✨ [Technical release summary](https://www.ibm.com/quantum/blog/qiskit-2-1-release-summary)  
 > 📝 [Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/2.1)  
-> 🏁 [2.1.2 milestone](https://github.com/Qiskit/qiskit/milestone/85) - unreleased  
-> 🏁 [2.1.1 milestone](https://github.com/Qiskit/qiskit/milestone/82)  
+> 🏁 [2.1.2 milestone](https://github.com/Qiskit/qiskit/milestone/85)    
+> ~🏁 [2.1.1 milestone](https://github.com/Qiskit/qiskit/milestone/82)~  
 > ~🏁 [2.1.0 milestone](https://github.com/Qiskit/qiskit/milestone/71)~
 
  - ‼️Expand C FFI to include:
@@ -88,7 +88,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 # Qiskit 1.4
 
 > 📝 [Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/1.4)  
-> 🏁 [1.4.4 milestone](https://github.com/Qiskit/qiskit/milestone/79) - unreleased  
+> 🏁 [1.4.5 milestone](https://github.com/Qiskit/qiskit/milestone/86) - unreleased    
+> ~🏁 [1.4.4 milestone](https://github.com/Qiskit/qiskit/milestone/79)~  
 > ~🏁 [1.4.3 milestone](https://github.com/Qiskit/qiskit/milestone/75)~  
 > ~🏁 [1.4.1 milestone](https://github.com/Qiskit/qiskit/milestone/74)~  
 > ~🏁 [1.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/52)~  
