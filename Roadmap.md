@@ -15,7 +15,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 ⏸️ Not yet started.  
 ▶️ On track. On the right path to make it into the release.  
 ⚠️ At risk. There’s a chance this might need to be bumped to the next release.  
-✅ Done or practically done.  
+✅ Done or practically done.
+⤴️ Deferred to the next release.  
 </details>
 
 <details>
@@ -56,9 +57,9 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - ‼️▶️ Expand C FFI: [Transpiler function and passes for default opt level](https://github.com/Qiskit/qiskit/issues/14245)
  - Keep oxidizing:
    * ❗▶️ [Continue moving transpiler passes](https://github.com/Qiskit/qiskit/issues/12208)
-   * ❗▶️ [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
+   * ❗⤴️ [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
    * ✅ Parameter classes ~[alternative 1](https://github.com/Qiskit/qiskit/pull/14207)~ [alternative 2](https://github.com/Qiskit/qiskit/pull/14757)
-   * ❗▶️ [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
+   * ❗⤴️ [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
  - Working towards building a fault-tolerant transpiler:
    * ❣️⏸️ [Implement Litinski transform](https://github.com/Qiskit/qiskit/issues/14657)
  - Dynamical Decoupling with stretch?
