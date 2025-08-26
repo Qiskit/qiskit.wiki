@@ -15,7 +15,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 ⏸️ Not yet started.  
 ▶️ On track. On the right path to make it into the release.  
 ⚠️ At risk. There’s a chance this might need to be bumped to the next release.  
-✅ Done or practically done.
+✅ Done or practically done.  
 ⤴️ Deferred to the next release.  
 </details>
 
