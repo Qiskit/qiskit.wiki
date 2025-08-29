@@ -4,22 +4,6 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 </details>
 
 <details>
-  <summary>Legend</summary>
-
-**Priority:**  
-‼️ This item is very important for this release.  
-❗ Would be great if this item makes it in.  
-❣️ This is a nice-to-have.  
-
-**Status:**  
-⏸️ Not yet started.  
-▶️ On track. On the right path to make it into the release.  
-⚠️ At risk. There’s a chance this might need to be bumped to the next release.  
-✅ Done or practically done.  
-⤴️ Deferred to the next release.  
-</details>
-
-<details>
   <summary>Long-term Releases</summary>
 
 # Qiskit 3.0
@@ -49,21 +33,30 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.2
 
-> [!TIP]
-> The stable release of Qiskit 2.2 is not out yet. However, it is possible to install it from source by running `pip install .` in the directory containing the code from the main branch.
+> [!TIP]  
+> This release is not yet final and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch, or install a pre-release (if available) with `pip install --pre qiskit`.
 
 > 🏁 [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77)
 
- - ‼️▶️ Expand C FFI: [Transpiler function and passes for default opt level](https://github.com/Qiskit/qiskit/issues/14245)
+ - `‼️✅` Expand C FFI: [Transpiler function and passes for default opt level](https://github.com/Qiskit/qiskit/issues/14245)
  - Keep oxidizing:
-   * ❗▶️ [Continue moving transpiler passes](https://github.com/Qiskit/qiskit/issues/12208)
-   * ❗⤴️ [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
-   * ✅ Parameter classes ~[alternative 1](https://github.com/Qiskit/qiskit/pull/14207)~ [alternative 2](https://github.com/Qiskit/qiskit/pull/14757)
-   * ❗⤴️ [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
+   * `❗▶️` [Continue moving transpiler passes](https://github.com/Qiskit/qiskit/issues/12208)
+   * `❗⤴️` [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
+   * `‼️✅` Parameter classes ~[alternative 1](https://github.com/Qiskit/qiskit/pull/14207)~ [alternative 2](https://github.com/Qiskit/qiskit/pull/14757)
+   * `❗⤴️` [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
  - Working towards building a fault-tolerant transpiler:
-   * ❣️⏸️ [Implement Litinski transform](https://github.com/Qiskit/qiskit/issues/14657)
- - ⏸️ Dynamical Decoupling with stretch
- - ‼️[Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
+   * `❣️⏸️` [Implement Litinski transform](https://github.com/Qiskit/qiskit/issues/14657)
+ - `💔⏸️` Dynamical Decoupling with stretch
+ - `‼️` [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
+
+
+<details>
+  <summary>Legend</summary>
+
+| Priority  | | Status |
+| ------------| --- | ------------- |
+| `‼️` Blocker for this release <br/> `❗` Important, but not a blocker <br/> `❣️` A nice-to-have <br/> `💔` Deprioritized | | `⏸️` Not yet started <br/> `▶️` On track. On the right path to make it into the release <br/>  `⚠️` At risk. There’s a chance this might need to be bumped to the next release <br/> `⤴️` Deferred to the next release. Very low chances to get in this release <br/>`🛑` On hold or blocked <br/>`✅` Done or practically done |  
+</details>
 
 
 # Qiskit 2.1
@@ -74,17 +67,17 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > ~🏁 [2.1.1 milestone](https://github.com/Qiskit/qiskit/milestone/82)~  
 > ~🏁 [2.1.0 milestone](https://github.com/Qiskit/qiskit/milestone/71)~
 
- - ‼️Expand C FFI to include:
-   * ✅ [Circuit construction with standard gates](https://github.com/Qiskit/qiskit/issues/13276) 
-   * ✅ [Target construction and interaction](https://github.com/Qiskit/qiskit/issues/14241)
- - ‼️✅ [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
- - ‼️✅ [Support annotations in boxes](https://github.com/Qiskit/qiskit/issues/13773)
- - ❗✅ [Easier compilation to discrete basis sets](../issues/13695)
- - ❗✅ [OpenQASM 3 exporters in Rust](https://github.com/Qiskit/qiskit/issues/13145)
- - ❗✅ [Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
- - ❣️✅ [Clifford+T transpilation](https://github.com/Qiskit/qiskit/issues/13695)
- - ❣️✅ [Pending deprecations from circuit library should move to deprecations](https://github.com/Qiskit/qiskit/pull/13604)
- - ❣️✅ [Initial work for improving ObservablesArray ergonomics](https://github.com/Qiskit/qiskit/issues/14129)
+ - Expand C FFI to include:
+   * [Circuit construction with standard gates](https://github.com/Qiskit/qiskit/issues/13276) 
+   * [Target construction and interaction](https://github.com/Qiskit/qiskit/issues/14241)
+ -  [Rust parameter expressions](https://github.com/Qiskit/qiskit/pull/13278)
+ -  [Support annotations in boxes](https://github.com/Qiskit/qiskit/issues/13773)
+ -  [Easier compilation to discrete basis sets](../issues/13695)
+ -  [OpenQASM 3 exporters in Rust](https://github.com/Qiskit/qiskit/issues/13145)
+ -  [Context aware DD](https://github.com/Qiskit/qiskit/pull/12825)
+ -  [Clifford+T transpilation](https://github.com/Qiskit/qiskit/issues/13695)
+ -  [Pending deprecations from circuit library should move to deprecations](https://github.com/Qiskit/qiskit/pull/13604)
+ -  [Initial work for improving ObservablesArray ergonomics](https://github.com/Qiskit/qiskit/issues/14129)
 
 # Qiskit 1.4
 
