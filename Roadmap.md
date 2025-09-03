@@ -20,16 +20,14 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 - No new features
 - Probably some minimal last-minute deprecations
 -->
+</details>
 
 # Qiskit 2.3
 
 > 🏁 [2.3.0 milestone](https://github.com/Qiskit/qiskit/milestone/83)
 
  - Add C FFI for building custom transpiler passes
- - Work on improving runtime efficiency of transpiler
  - Support for synthesis floor planning of abstract blocks
-
-</details>
 
 # Qiskit 2.2
 
