@@ -42,7 +42,6 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * `❗▶️` [Continue moving transpiler passes](https://github.com/Qiskit/qiskit/issues/12208)
    * `❗▶️` [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
    * `❗▶️` [QPY](https://github.com/Qiskit/qiskit/issues/13131) or/and OpenQASM3 serialization
- - Support for synthesis floor planning of abstract blocks
  - `🛑` [Dynamical Decoupling with stretch](https://github.com/Qiskit/qiskit/issues/14685)
  - `❗Transpiler performance: layout and routing improvements
 
