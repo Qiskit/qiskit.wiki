@@ -40,7 +40,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 > 🏁 [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77)
 
- - `‼️✅` Expand C FFI: [Transpiler function and passes for default opt level](https://github.com/Qiskit/qiskit/issues/14245)
+ - `‼️✅` Expand C FFI: [Transpiler function and passes](https://github.com/Qiskit/qiskit/issues/14245)
  - Keep oxidizing:
    * `❗▶️` [Continue moving transpiler passes](https://github.com/Qiskit/qiskit/issues/12208)
    * `❗⤴️` [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
