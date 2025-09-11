@@ -6,9 +6,6 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 <details>
   <summary>Long-term Releases</summary>
 
-# Qiskit 3.0
- - Compilation of circuits + observables
-
 # Qiskit 2.4
 <!--
 > [!IMPORTANT]
@@ -22,34 +19,32 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 -->
 </details>
 
+# Qiskit 3.0
+
+> 🏁 [3.0.0 milestone](https://github.com/Qiskit/qiskit/milestone/76)
+
+ - Compilation of circuits + observables
+ - Add C FFI for:
+   - building custom gates
+   - building custom passmanagers
+ - Work towards fault tolerant architectures and error correction 
+
 # Qiskit 2.3
+
+> [!TIP]  
+> This release is not yet final and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
 
 > 🏁 [2.3.0 milestone](https://github.com/Qiskit/qiskit/milestone/83)
 
- - Add C FFI for building custom transpiler passes
+ - Add C FFI for building custom transpiler passes. This needs:
+   * `❗▶️` `DAGCircuit` C FFI
  - Keep oxidizing:
    * `❗▶️` [Continue moving transpiler passes](https://github.com/Qiskit/qiskit/issues/12208)
    * `❗▶️` [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
-   * `❗▶️` [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
+   * `❗▶️` [QPY](https://github.com/Qiskit/qiskit/issues/13131) or/and OpenQASM3 serialization
  - Support for synthesis floor planning of abstract blocks
-
-# Qiskit 2.2
-
-> [!TIP]  
-> This release is not yet final and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch, or install a pre-release (if available) with `pip install --pre qiskit`.
-
-> 🏁 [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77)
-
- - `‼️✅` Expand C FFI: [Transpiler function and passes](https://github.com/Qiskit/qiskit/issues/14245)
- - Keep oxidizing:
-   * `❗✅` [Transpiler passes for preset passmanagers](https://github.com/Qiskit/qiskit/issues/12208)
-   * `❗⤴️` [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
-   * `‼️✅` Parameter classes ~[alternative 1](https://github.com/Qiskit/qiskit/pull/14207)~ [alternative 2](https://github.com/Qiskit/qiskit/pull/14757)
-   * `❗⤴️` [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
- - Working towards building a fault-tolerant transpiler:
-   * `❣️✅` [Implement Litinski transform](https://github.com/Qiskit/qiskit/issues/14657)
- - `💔⏸️` [Dynamical Decoupling with stretch](https://github.com/Qiskit/qiskit/issues/14685)
- - `‼️✅` [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
+ - `🛑` [Dynamical Decoupling with stretch](https://github.com/Qiskit/qiskit/issues/14685)
+ - `❗Transpiler performance: layout and routing improvements
 
 <details>
   <summary>Legend</summary>
@@ -59,6 +54,23 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 | `‼️` Blocker for this release <br/> `❗` Important, but not a blocker <br/> `❣️` A nice-to-have <br/> `💔` Deprioritized | | `⏸️` Not yet started <br/> `▶️` On track. On the right path to make it into the release <br/>  `⚠️` At risk. There’s a chance this might need to be bumped to the next release <br/> `⤴️` Deferred to the next release. Very low chances to get in this release <br/>`🛑` On hold or blocked <br/>`✅` Done or practically done |  
 </details>
 
+
+
+# Qiskit 2.2
+
+> [!TIP]  
+> This release is not yet final and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `stable/2.2` branch, or install a pre-release (if available) with `pip install --pre qiskit`.
+
+> 🏁 [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77)
+
+ - Expand C FFI: [Transpiler function and passes](https://github.com/Qiskit/qiskit/issues/14245)
+ - Keep oxidizing:
+   * [Transpiler passes for preset passmanagers](https://github.com/Qiskit/qiskit/issues/12208)
+   * [Parameter classes](https://github.com/Qiskit/qiskit/pull/14757)
+   * [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
+ - Working towards building a fault-tolerant transpiler:
+   * [Litinski transform](https://github.com/Qiskit/qiskit/issues/14657)
+ - [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
 
 # Qiskit 2.1
 
