@@ -73,7 +73,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > [!TIP]  
 > This release is not yet final and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `stable/2.2` branch, or install a pre-release (if available) with `pip install --pre qiskit`.
 
-<!-->
+<!--
 [!TIP]  
 > Qiskit 2.2 is the current stable release. Bug fixes are delivered through patch releases or in the next minor release, which typically follows about 3 months after 2.2.0.
 -->
