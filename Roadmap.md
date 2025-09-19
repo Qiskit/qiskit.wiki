@@ -56,7 +56,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * `‼️⏸️` New plugin for better Clifford+T synthesis
    * `‼️⏸️` Improve optimization of fault-tolerant circuits
  - Transpiler performance:
-   * `❗` Layout and routing improvements. Faster VF2 probably means better output.
+   * `❗` Layout and routing improvements. [Faster VF2](https://github.com/Qiskit/qiskit/issues/14866) probably means better output.
    * `❗` Unitary synthesis speed up
    * `❣️` `BasisConstructor`, a more efficient alternative to `BasisTranslator` https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses
 
