@@ -58,7 +58,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - Transpiler performance:
    * `❗` Layout and routing improvements. [Faster VF2](https://github.com/Qiskit/qiskit/issues/14866) probably means better output.
    * `❗` Unitary synthesis speed up
-   * `❣️` `BasisConstructor`, a more efficient alternative to `BasisTranslator` https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses
+   * `❣️` [`BasisConstructor`, a more efficient alternative to `BasisTranslator`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses)
 
 <details>
   <summary>Legend</summary>
