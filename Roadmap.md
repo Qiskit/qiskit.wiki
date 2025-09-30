@@ -55,7 +55,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - Work towards fault-tolerance:
    * `‼️⏸️` New plugin for better Clifford+T synthesis
    * `‼️⏸️` Improve optimization of fault-tolerant circuits
-   * `❗⏸️` Adding PauliProductMeasurement instruction to support Pauli measurements
+   * `❗⏸️` Adding `PauliProductMeasurement` instruction to support Pauli measurements
  - Transpiler performance:
    * `❗` Layout and routing improvements. [Faster VF2](https://github.com/Qiskit/qiskit/issues/14866) probably means better output.
    * `❗` Unitary synthesis speed up
