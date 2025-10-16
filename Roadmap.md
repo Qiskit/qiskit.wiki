@@ -17,10 +17,10 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.N
 
-> [!IMPORTANT]  
+> <!-- [!IMPORTANT] -->  
 > Qiskit 2.N will be the final minor release in the 2.x series and, as such, will receive extended bug-fix support for at least 6 months after the release of Qiskit 3.0, and security fixes for 12 months.  
 
-> [!TIP]  
+> <!--[!TIP]   -->
 > The release date of Qiskit 2.N depends on when Qiskit 3.0 ships, which is not yet scheduled but is likely in 2026.  
 > Until then, the 2.x series will continue with minor releases (and new backwards-compatibility features) on the usual ~3-month cadence.
 > The last minor release in the 2.x series (2.N) will have no new features and will be released just before Qiskit 3.0.  
