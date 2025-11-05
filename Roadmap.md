@@ -1,3 +1,5 @@
+If you want to learn more about the Qiskit version strategy, check [qisk.it/semver](https://qisk.it/semver)
+
 <details>
   <summary>Disclaimer</summary>
 This roadmap is intended to provide guidance and does not constitute a contractual commitment. Items that do not make it into a specific version will be shifted to subsequent releases. Priorities may be adjusted or items deprioritized as needed. To ensure compatibility with upcoming changes, we recommend running your tests against the main branch, which remains functional and up-to-date. Additionally, most minor releases are preceded by a release candidate, available two weeks before, which can also be used for testing purposes.
