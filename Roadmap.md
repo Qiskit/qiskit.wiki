@@ -45,26 +45,25 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > [!TIP]  
 > This release is not yet final and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
 
+`link to the project board`
+
 > 🏁 [2.3.0 milestone](https://github.com/Qiskit/qiskit/milestone/83)
 
- - Building C FFI: Provides an interface to call Qiskit from C
+ - Building C FFI: Make it possible to write passes in C. For that: <!-- demo -->
    * `‼️▶️` [`DAGCircuit` C FFI](https://github.com/Qiskit/qiskit/pull/15337/): To build custom transpiler passes in C
-   * `❗▶️` [Parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
-   * `❣️` Extend the interface to call passes with `DAGCircuit`
+   * `❗⚠️` [Parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
+   * `❣️⤴️` Extend the interface to call passes with `DAGCircuit`
  - Oxidizing: moving components to Rust usually give performance improvements or/and allows to expose a C FFI on those components  
    * `‼️▶️` [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
-   * `‼️▶️` [QPY](https://github.com/Qiskit/qiskit/pull/14166) or/and OpenQASM3 serialization
- - Work towards fault-tolerance:
-   * `❗` New plugin for better Clifford+T synthesis
-     - `▶️` [Ross-Selinger](https://github.com/Qiskit/qiskit/pull/14166)
-   * `❗▶️` Improve optimization of fault-tolerant circuits
+   * `❗▶️` [QPY](https://github.com/Qiskit/qiskit/pull/14166) or/and OpenQASM3 serialization
+   * `❗✅` [Unitary synthesis QSD](https://github.com/Qiskit/qiskit/pull/14797)
+ - Work towards fault-tolerance: Improve optimization of fault-tolerant circuits <!-- demo -->
+   * `❗▶️` New plugin for better Clifford+T synthesis: [gridsynth](https://github.com/Qiskit/qiskit/pull/14166)
    * `❗✅` [Adding `PauliProductMeasurement` instruction to support Pauli measurements](https://github.com/Qiskit/qiskit/pull/15126)
  - Transpiler performance:
-   * `❗▶️` Layout and routing improvements. [Faster VF2](https://github.com/Qiskit/qiskit/issues/14866) probably means better output.
-   * `❗` Unitary synthesis speed up
-     - `✅` [Optimize the `OptimizeCliffordT` transpiler pass](https://github.com/Qiskit/qiskit/pull/14996)
-     - `▶️` [Speedup `LitinskiTransformation` pass](https://github.com/Qiskit/qiskit/pull/15318) 
-   * `❣️` [`BasisConstructor`, a more efficient alternative to `BasisTranslator`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses)
+   * `❗✅` Layout and routing improvements. [Faster VF2](https://github.com/Qiskit/qiskit/issues/14866) probably means better output.
+   * `❗✅` [Unitary synthesis CX count improvement](https://github.com/Qiskit/qiskit/pull/14721)
+   * `❣️💔` [`BasisConstructor`, a more efficient alternative to `BasisTranslator`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses)
 
 <details>
   <summary>Legend</summary>
