@@ -48,19 +48,22 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > 🏁 [2.3.0 milestone](https://github.com/Qiskit/qiskit/milestone/83)
 
  - Building C FFI: Provides an interface to call Qiskit from C
-   * `‼️▶️` `DAGCircuit` C FFI: To build custom transpiler passes in C
-   * `❗` [Parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
+   * `‼️▶️` [`DAGCircuit` C FFI](https://github.com/Qiskit/qiskit/pull/15337/): To build custom transpiler passes in C
+   * `❗▶️` [Parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
    * `❣️` Extend the interface to call passes with `DAGCircuit`
  - Oxidizing: moving components to Rust usually give performance improvements or/and allows to expose a C FFI on those components  
    * `‼️▶️` [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
-   * `‼️▶️` [QPY](https://github.com/Qiskit/qiskit/issues/13131) or/and OpenQASM3 serialization
+   * `‼️▶️` [QPY](https://github.com/Qiskit/qiskit/pull/14166) or/and OpenQASM3 serialization
  - Work towards fault-tolerance:
-   * `❗⏸️` New plugin for better Clifford+T synthesis
-   * `❗⏸️` Improve optimization of fault-tolerant circuits
-   * `❗⏸️` Adding `PauliProductMeasurement` instruction to support Pauli measurements
+   * `❗` New plugin for better Clifford+T synthesis
+     - `▶️` [Ross-Selinger](https://github.com/Qiskit/qiskit/pull/14166)
+   * `❗▶️` Improve optimization of fault-tolerant circuits
+   * `❗✅` [Adding `PauliProductMeasurement` instruction to support Pauli measurements](https://github.com/Qiskit/qiskit/pull/15126)
  - Transpiler performance:
-   * `❗` Layout and routing improvements. [Faster VF2](https://github.com/Qiskit/qiskit/issues/14866) probably means better output.
+   * `❗▶️` Layout and routing improvements. [Faster VF2](https://github.com/Qiskit/qiskit/issues/14866) probably means better output.
    * `❗` Unitary synthesis speed up
+     - `✅` [Optimize the `OptimizeCliffordT` transpiler pass](https://github.com/Qiskit/qiskit/pull/14996)
+     - `▶️` [Speedup `LitinskiTransformation` pass](https://github.com/Qiskit/qiskit/pull/15318) 
    * `❣️` [`BasisConstructor`, a more efficient alternative to `BasisTranslator`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses)
 
 <details>
