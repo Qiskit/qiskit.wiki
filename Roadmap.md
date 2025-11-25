@@ -77,8 +77,11 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > Qiskit 2.2 is the current stable release.
 > Bug fixes are delivered through patch releases or in the next minor release, which typically follows about 3 months after 2.2.0.
 
-> 🏁 [2.2.1 milestone](https://github.com/Qiskit/qiskit/milestone/87) unreleased  
-> 🏁 [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77)
+> 🏁 [2.2.4 milestone](https://github.com/Qiskit/qiskit/milestone/90) unreleased    
+> ~🏁 [2.2.3 milestone](https://github.com/Qiskit/qiskit/milestone/89?closed=1)~    
+> ~🏁 [2.2.2 milestone](https://github.com/Qiskit/qiskit/milestone/88?closed=1)~  
+> ~🏁 [2.2.1 milestone](https://github.com/Qiskit/qiskit/milestone/87?closed=1)~   
+> ~🏁 [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77?closed=1)~
 
  - Expand C FFI: [Transpiler function and passes](https://github.com/Qiskit/qiskit/issues/14245)
  - Keep oxidizing:
@@ -91,8 +94,9 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 1.4
 
-> 📝 [Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/1.4)  
-> 🏁 [1.4.5 milestone](https://github.com/Qiskit/qiskit/milestone/86) - unreleased    
+> 📝 [Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/1.4)   
+> 🏁 [1.4.6 milestone](https://github.com/Qiskit/qiskit/milestone/91) (only security bug fixes)  
+> ~🏁 [1.4.5 milestone](https://github.com/Qiskit/qiskit/milestone/86?closed=1)~    
 > ~🏁 [1.4.4 milestone](https://github.com/Qiskit/qiskit/milestone/79?closed=1)~  
 > ~🏁 [1.4.3 milestone](https://github.com/Qiskit/qiskit/milestone/75?closed=1)~  
 > ~🏁 [1.4.1 milestone](https://github.com/Qiskit/qiskit/milestone/74?closed=1)~  
@@ -100,7 +104,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 
 > [!IMPORTANT]
-> Qiskit 1.4 is the last minor release of 1.*. As such, it has extended support and will stop having bug-fix support not earlier than 6-months after the release of Qiskit 2.0 (around Sep 2025). 1.4 is the transitional release. Therefore, if no deprecation warnings are raised in 1.4, you are probably ready to move to 2.0.
+> Qiskit 1.4 is the last minor release of 1.*. As such, it had extended bug-fix support until Oct 13, 2025 (with the release of [1.4.5](https://pypi.org/project/qiskit/1.4.5/). 1.4 is the transitional release. Therefore, if no deprecation warnings are raised in 1.4, you are probably ready to move to 2.0.
+> **The 1.4 series has security support until April 2026**.
 
 <details>
   <summary>Show unmaintained releases</summary>
