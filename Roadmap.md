@@ -45,8 +45,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > [!TIP]  
 > This release is not yet final and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
 
-`link to the project board`
-
+> 📋 [Qiskit 2.3 board](https://github.com/orgs/Qiskit/projects/59)  
 > 🏁 [2.3.0 milestone](https://github.com/Qiskit/qiskit/milestone/83)
 
  - Building C FFI: Make it possible to write passes in C. For that: <!-- demo -->
@@ -61,7 +60,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * `❗▶️` New plugin for better Clifford+T synthesis: [gridsynth](https://github.com/Qiskit/qiskit/pull/14166)
    * `❗✅` [Adding `PauliProductMeasurement` instruction to support Pauli measurements](https://github.com/Qiskit/qiskit/pull/15126)
  - Transpiler performance:
-   * `❗✅` Layout and routing improvements. [Faster VF2](https://github.com/Qiskit/qiskit/issues/14866) probably means better output.
+   * `❗` Layout and routing improvements
+     - `❗✅` [Faster VF2](https://github.com/Qiskit/qiskit/issues/14866) (which probably also means better output)
    * `❗✅` [Unitary synthesis CX count improvement](https://github.com/Qiskit/qiskit/pull/14721)
    * `❣️💔` [`BasisConstructor`, a more efficient alternative to `BasisTranslator`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses)
 
