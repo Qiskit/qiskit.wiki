@@ -59,6 +59,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  - Work towards fault-tolerance: Improve optimization of fault-tolerant circuits <!-- demo -->
    * `❗▶️` New plugin for better Clifford+T synthesis: [gridsynth](https://github.com/Qiskit/qiskit/pull/14166)
    * `❗✅` [Adding `PauliProductMeasurement` instruction to support Pauli measurements](https://github.com/Qiskit/qiskit/pull/15126)
+   * `❗✅` [Optimize the `OptimizeCliffordT` transpiler pass](https://github.com/Qiskit/qiskit/pull/14996)
+   * `❗▶️` [Speedup `LitinskiTransformation` pass](https://github.com/Qiskit/qiskit/pull/15318) 
  - Transpiler performance:
    * `❗` Layout and routing improvements
      - `❗✅` [Faster VF2](https://github.com/Qiskit/qiskit/issues/14866) (which probably also means better output)
