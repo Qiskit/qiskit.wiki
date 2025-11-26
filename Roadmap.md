@@ -65,7 +65,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * `❗` Layout and routing improvements
      - `❗✅` [Faster VF2](https://github.com/Qiskit/qiskit/issues/14866) (which probably also means better output)
    * `❗✅` [Unitary synthesis CX count improvement](https://github.com/Qiskit/qiskit/pull/14721)
-   * `❣️💔` [`BasisConstructor`, a more efficient alternative to `BasisTranslator`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses)
+   * `💔⏸️` [`BasisConstructor`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses) as a more efficient alternative to `BasisTranslator`]
 
 <details>
   <summary>Legend</summary>
