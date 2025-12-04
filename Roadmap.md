@@ -45,12 +45,6 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.4
 
-> 📋 [Qiskit 2.4 backlog board](https://github.com/orgs/Qiskit/projects/63)  
-> 🏁 [2.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/84)  
-
-
-# Qiskit 2.4
-
 📋 [Qiskit 2.4 backlog board](https://github.com/orgs/Qiskit/projects/63)  
 🏁 [2.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/84)
 
