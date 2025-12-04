@@ -50,7 +50,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
  - Building C FFI: Make it possible to write passes in C. For that: <!-- demo -->
    * `‼️▶️` [`DAGCircuit` C FFI](https://github.com/Qiskit/qiskit/pull/15337/): To build custom transpiler passes in C
-   * `❗⚠️` [Parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
+   * `❗⤴️` [Parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
    * `❣️⤴️` Extend the interface to call passes with `DAGCircuit`
  - Oxidizing: moving components to Rust usually give performance improvements or/and allows to expose a C FFI on those components  
    * `‼️▶️` [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
