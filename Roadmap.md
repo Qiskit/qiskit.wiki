@@ -45,22 +45,29 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.4
 
-> 📋 [Qiskit 2.4 board](https://github.com/orgs/Qiskit/projects/63)  
+> 📋 [Qiskit 2.4 backlog board](https://github.com/orgs/Qiskit/projects/63)  
 > 🏁 [2.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/84)  
 
- - **Building C FFI**: safe transpiler pass with custom gates as a `pip install`‘able C extension module
-   * take `libpython` out of `libqiskit`
-   * `P0`: be able to define custom gates in Rust/C
-   * `P0`: have safe Python extension modules
-   * `P1` [Parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
-   * `P1` Extend the interface to call passes with `DAGCircuit`
- - **Dynamic circuits**:  
-   * Annotations for individual `PackedInstructions` (sets up for Rust-native annotations in the future)
-   * Custom `call` instruction based on [new ControlFlow structure](https://github.com/Qiskit/qiskit/pull/14568)
- - **Transpiler improvements**: New transpiler features, as well as, performance improvements in runtime and algorithms  
+
+# Qiskit 2.4
+
+📋 [Qiskit 2.4 backlog board](https://github.com/orgs/Qiskit/projects/63)  
+🏁 [2.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/84)
+
+ - **Building C FFI**: Move Qiskit closer to safe transpiler passes with custom gates as a `pip install`-able C extension module
+   * remove `libpython` from `libqiskit`
+   * `P0`: be able to define custom gates in Rust or C
+   * `P0`: support safe Python extension modules
+   * `P1`: [Parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
+   * `P1`: extend the interface to call passes with `DAGCircuit`
+ - **Transpiler improvements**: New transpiler features and performance improvements in runtime and algorithms.  
    * new `UnitarySynthesis` work to enable parallel 2Q optimization
-   * Audit preset pass manager to remove or improve passes
- - **Work towards fault-tolerance**: Improve optimization of fault-tolerant circuits <!-- demo: show improvement on performance / memory benchmarks of compilation of PPM and PauliEvo gate -->
+   * Audit preset pass manager to to remove or adjust transpilation pipelines
+ - **Dynamic circuits**:
+   * Annotations for individual `PackedInstructions` to prepare for Rust-native annotations later
+   * Custom `call` instruction based on the [new ControlFlow structure](https://github.com/Qiskit/qiskit/pull/14568)
+ - **Work toward fault tolerance**: Improve optimization of fault-tolerant circuits <!-- demo: show improvement on performance / memory benchmarks of compilation of PPM and PauliEvo gate -->
+   * what is needed for a preset passmanager that support FT circuits?
    * port `PauliEvolutionGate` to Rust
 
 
@@ -77,34 +84,34 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > [!TIP]  
 > This release is not yet final and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
 
-> 📋 [Qiskit 2.3 board](https://github.com/orgs/Qiskit/projects/59)  
+> 📋 [Qiskit 2.3 backlog board](https://github.com/orgs/Qiskit/projects/59)  
 > 🏁 [2.3.0 milestone](https://github.com/Qiskit/qiskit/milestone/83)
 
  - **Building C FFI**: Make it possible to write passes in C. For that: <!-- demo -->
-   * `‼️▶️` [`DAGCircuit` C FFI](https://github.com/Qiskit/qiskit/pull/15337/): To build custom transpiler passes in C
-   * `❗⤴️` [Parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
-   * `❣️⤴️` Extend the interface to call passes with `DAGCircuit`
+   * `P0▶️` [`DAGCircuit` C FFI](https://github.com/Qiskit/qiskit/pull/15337/): To build custom transpiler passes in C
+   * `P1⤴️` [Parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
+   * `P2⤴️` Extend the interface to call passes with `DAGCircuit`
  - **Oxidizing**: moving components to Rust usually give performance improvements or/and allows to expose a C FFI on those components  
-   * `‼️▶️` [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
-   * `❗▶️` [QPY](https://github.com/Qiskit/qiskit/pull/14166) or/and OpenQASM3 serialization
-   * `❗✅` [Unitary synthesis QSD](https://github.com/Qiskit/qiskit/pull/14797)
+   * `P0✅` [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
+   * `P1▶️` [QPY](https://github.com/Qiskit/qiskit/pull/14166) or/and OpenQASM3 serialization
+   * `P1✅` [Unitary synthesis QSD](https://github.com/Qiskit/qiskit/pull/14797)
  - **Work towards fault-tolerance**: Improve optimization of fault-tolerant circuits <!-- demo -->
-   * `❗▶️` New plugin for better Clifford+T synthesis: [gridsynth](https://github.com/Qiskit/qiskit/pull/14166)
-   * `❗✅` [Adding `PauliProductMeasurement` instruction to support Pauli measurements](https://github.com/Qiskit/qiskit/pull/15126)
-   * `❗✅` [Optimize the `OptimizeCliffordT` transpiler pass](https://github.com/Qiskit/qiskit/pull/14996)
-   * `❗▶️` [Speedup `LitinskiTransformation` pass](https://github.com/Qiskit/qiskit/pull/15318) 
+   * `P1▶️` New plugin for better Clifford+T synthesis: [gridsynth](https://github.com/Qiskit/qiskit/pull/15270)
+   * `P1✅` [Adding `PauliProductMeasurement` instruction to support Pauli measurements](https://github.com/Qiskit/qiskit/pull/15126)
+   * `P1✅` [Optimize the `OptimizeCliffordT` transpiler pass](https://github.com/Qiskit/qiskit/pull/14996)
+   * `P1✅` [Speedup `LitinskiTransformation` pass](https://github.com/Qiskit/qiskit/pull/15318) 
  - **Transpiler performance**:
-   * `❗` Layout and routing improvements
-     - `❗✅` [Faster VF2](https://github.com/Qiskit/qiskit/issues/14866) (which probably also means better output)
-   * `❗✅` [Unitary synthesis CX count improvement](https://github.com/Qiskit/qiskit/pull/14721)
-   * `💔⏸️` [`BasisConstructor`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses) as a more efficient alternative to `BasisTranslator`
+   * `P1` Layout and routing improvements
+     - `P1✅` [Faster VF2](https://github.com/Qiskit/qiskit/issues/14866) (which probably also means better output)
+   * `P1✅` [Unitary synthesis CX count improvement](https://github.com/Qiskit/qiskit/pull/14721)
+   * `DP⏸️` [`BasisConstructor`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses) as a more efficient alternative to `BasisTranslator`
 
 <details>
   <summary>Legend</summary>
 
 | Priority  | | Status |
 | ------------| --- | ------------- |
-| `‼️` Blocker for this release <br/> `❗` Important, but not a blocker <br/> `❣️` A nice-to-have <br/> `💔` Deprioritized | | `⏸️` Not yet started <br/> `▶️` On track. On the right path to make it into the release <br/>  `⚠️` At risk. There’s a chance this might need to be bumped to the next release <br/> `⤴️` Deferred to the next release. Very low chances to get in this release <br/>`🛑` On hold or blocked <br/>`✅` Done or practically done |  
+| `P0` Blocker for this release <br/> `P1` Important, but not a blocker <br/> `P2` A nice-to-have <br/> `DP` Deprioritized | | `⏸️` Not yet started <br/> `▶️` On track. On the right path to make it into the release <br/>  `⚠️` At risk. There’s a chance this might need to be bumped to the next release <br/> `⤴️` Deferred to the next release. Very low chances to get in this release <br/>`🛑` On hold or blocked <br/>`✅` Done or practically done |  
 </details>
 
 # Qiskit 2.2
