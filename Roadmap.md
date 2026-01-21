@@ -78,12 +78,11 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > **Qiskit 2.3** is the current stable release.
 > Bug fixes are delivered through patch releases or in the next minor release, which typically follows about 3 months after 2.3.0.
 
-> 🏁 [2.3.0 milestone](https://github.com/Qiskit/qiskit/milestone/83)
+> 🏁 [2.3.1 milestone](https://github.com/Qiskit/qiskit/milestone/92)
+> 🏁 ~[2.3.0 milestone](https://github.com/Qiskit/qiskit/milestone/83)~
 
  - **Building C FFI**: Make it possible to write passes in C. For that: <!-- demo -->
    * `DAGCircuit` C FFI: To build custom transpiler passes in C
-   * `P1⤴️` [Parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
-   * `P2⤴️` Extend the interface to call passes with `DAGCircuit`
  - **Oxidizing**: moving components to Rust usually give performance improvements or/and allows to expose a C FFI on those components  
    * [Control flow](https://github.com/Qiskit/qiskit/pull/14568)
    * [Unitary synthesis QSD](https://github.com/Qiskit/qiskit/pull/14797)
