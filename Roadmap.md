@@ -35,7 +35,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.5
 
-> 🏁 2.5.0 milestone (TBD)
+> 🏁 [2.5.0 milestone (without planned release dates yet)](https://github.com/Qiskit/qiskit/milestone/93)
 
  * Deferred from previous releases
  * Rust/C pass manager
@@ -51,8 +51,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > [!TIP]  
 > **Qiskit 2.4** is not released yet and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
 
-📋 [Qiskit 2.4 backlog board](https://github.com/orgs/Qiskit/projects/63)  
-🏁 [2.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/84)
+> 📋 [Qiskit 2.4 backlog board](https://github.com/orgs/Qiskit/projects/63)  
+> 🏁 [2.4.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/84)
 
  - **Building C FFI**: Move Qiskit closer to safe transpiler passes with custom gates as a `pip install`-able C extension module
    * `P1`: [remove `libpython` from `libqiskit`](https://github.com/Qiskit/qiskit/issues/14240)
@@ -85,6 +85,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > **Qiskit 2.3** is the current stable release.
 > Bug fixes are delivered through patch releases or in the next minor release, which typically follows about 3 months after 2.3.0.
 
+> 📝 [1.4 Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/2.3)  
+> 🚀 [2.3 Release Summary](https://www.ibm.com/quantum/blog/qiskit-2-3-release-summary)     
 > 🏁 [2.3.1 milestone](https://github.com/Qiskit/qiskit/milestone/92)  
 > 🏁 ~[2.3.0 milestone](https://github.com/Qiskit/qiskit/milestone/83)~
 
