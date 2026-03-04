@@ -30,13 +30,16 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 - No new features
 - Probably some minimal last-minute deprecations
 
+</details>
+
+
 # Qiskit 2.5
 
 > 🏁 2.5.0 milestone (TBD)
 
  * Deferred from previous releases
  * Rust/C pass manager
- * Circuit "floor planning” for fitting “larger” virtual circuits into smaller physical devices by reuse, etc
+ * Circuit "floor planning” for fitting "larger" virtual circuits into smaller physical devices by reuse, etc
  * Some support for doing resource estimation <!-- (perhaps then tagging instructions with annotations to control high-level synthesis error budgets) -->
  * New OpenQASM 3 handling
  * [`BasisConstructor`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses) as a more efficient alternative to `BasisTranslator`
@@ -52,29 +55,33 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 🏁 [2.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/84)
 
  - **Building C FFI**: Move Qiskit closer to safe transpiler passes with custom gates as a `pip install`-able C extension module
-   * remove `libpython` from `libqiskit`
-   * `P0`: be able to define custom gates in Rust or C
-   * `P0`: support safe Python extension modules
+   * `P1`: [remove `libpython` from `libqiskit`](https://github.com/Qiskit/qiskit/issues/14240)
+   * `P0▶️`: [be able to define custom gates in Rust or C](https://github.com/Qiskit/qiskit/pull/15684)
+   * `P0`: [support safe Python extension modules](https://github.com/Qiskit/qiskit/issues/15572)
    * `P1`: [Parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
    * `P1`: extend the interface to call passes with `DAGCircuit` as a parameter
-   * `P1▶️` [QPY](https://github.com/Qiskit/qiskit/pull/14166) serialization
+   * `P1✅` [QPY serialization in Rust](https://github.com/Qiskit/qiskit/pull/14166)
  - **Transpiler improvements**: New transpiler features and performance improvements in runtime and algorithms.  
    * new `UnitarySynthesis` work to enable parallel 2Q optimization
    * Audit preset pass manager to to remove or adjust transpilation pipelines
  - **Dynamic circuits**:
-   * Annotations for individual `PackedInstructions` to prepare for Rust-native annotations later
+   * [Annotations for individual `PackedInstructions` to prepare for Rust-native annotations later](https://github.com/Qiskit/qiskit/pull/15652)
    * Custom `call` instruction based on the [new ControlFlow structure](https://github.com/Qiskit/qiskit/pull/14568)
  - **Work toward fault tolerance**: Improve optimization of fault-tolerant circuits <!-- demo: show improvement on performance / memory benchmarks of compilation of PPM and PauliEvo gate -->
-   * what is needed for a preset passmanager that support FT circuits?
-   * port `PauliEvolutionGate` to Rust
+   * [what is needed for a preset passmanager that support FT circuits?](https://github.com/Qiskit/qiskit/issues/15457)
+     - `P0▶️`: [Improved clifford-T pipeline](https://github.com/Qiskit/qiskit/pull/15625)
+   * `P1`: [port `PauliEvolutionGate` to Rust](https://github.com/Qiskit/qiskit/issues/15450)
 
+<details>
+  <summary>Legend</summary>
 | Priority  | | Status |
 | ------------| --- | ------------- |
 | `P0` Blocker for this release <br/> `P1` Important, but not a blocker <br/> `P2` A nice-to-have <br/> `DP` Deprioritized | | `⏸️` Not yet started <br/> `▶️` On track. On the right path to make it into the release <br/>  `⚠️` At risk. There’s a chance this might need to be bumped to the next release <br/> `⤴️` Deferred to the next release. Very low chances to get in this release <br/>`🛑` On hold or blocked <br/>`✅` Done or practically done |  
+</details>
 
 # Qiskit 2.3
 
-> [!TIP]  
+> [!IMPORTANT]  
 > **Qiskit 2.3** is the current stable release.
 > Bug fixes are delivered through patch releases or in the next minor release, which typically follows about 3 months after 2.3.0.
 
@@ -95,37 +102,10 @@ This roadmap is intended to provide guidance and does not constitute a contractu
    * [Faster VF2](https://github.com/Qiskit/qiskit/issues/14866) (which probably also means better output)
    * [Unitary synthesis CX count improvement](https://github.com/Qiskit/qiskit/pull/14721)
 
-# Qiskit 2.2
-
-> [!TIP]  
-> Qiskit 2.2 is the current stable release.
-> Bug fixes are delivered through patch releases or in the next minor release, which typically follows about 3 months after 2.2.0.
-
-> 🏁 [2.2.4 milestone](https://github.com/Qiskit/qiskit/milestone/90) unreleased    
-> ~🏁 [2.2.3 milestone](https://github.com/Qiskit/qiskit/milestone/89?closed=1)~    
-> ~🏁 [2.2.2 milestone](https://github.com/Qiskit/qiskit/milestone/88?closed=1)~  
-> ~🏁 [2.2.1 milestone](https://github.com/Qiskit/qiskit/milestone/87?closed=1)~   
-> ~🏁 [2.2.0 milestone](https://github.com/Qiskit/qiskit/milestone/77?closed=1)~
-
- - Expand C FFI: [Transpiler function and passes](https://github.com/Qiskit/qiskit/issues/14245)
- - Keep oxidizing:
-   * [Transpiler passes for preset passmanagers](https://github.com/Qiskit/qiskit/issues/12208)
-   * [Parameter classes](https://github.com/Qiskit/qiskit/pull/14757)
-   * [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
- - Working towards building a fault-tolerant transpiler:
-   * [Litinski transform](https://github.com/Qiskit/qiskit/issues/14657)
- - [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
-
 # Qiskit 1.4
 
-> 📝 [Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/1.4)   
-> 🏁 [1.4.6 milestone](https://github.com/Qiskit/qiskit/milestone/91) (only security bug fixes)  
-> ~🏁 [1.4.5 milestone](https://github.com/Qiskit/qiskit/milestone/86?closed=1)~    
-> ~🏁 [1.4.4 milestone](https://github.com/Qiskit/qiskit/milestone/79?closed=1)~  
-> ~🏁 [1.4.3 milestone](https://github.com/Qiskit/qiskit/milestone/75?closed=1)~  
-> ~🏁 [1.4.1 milestone](https://github.com/Qiskit/qiskit/milestone/74?closed=1)~  
-> ~🏁 [1.4.0 milestone](https://github.com/Qiskit/qiskit/milestone/52?closed=1)~  
-
+> 📝 [1.4 Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/1.4)   
+> 🏁 [1.4.6 milestone](https://github.com/Qiskit/qiskit/milestone/91) to be released, if necessary (only security bug fixes)  
 
 > [!IMPORTANT]
 > Qiskit 1.4 is the last minor release of 1.*. As such, it had extended bug-fix support until Oct 13, 2025 (with the release of [1.4.5](https://pypi.org/project/qiskit/1.4.5/). 1.4 is the transitional release. Therefore, if no deprecation warnings are raised in 1.4, you are probably ready to move to 2.0.
@@ -139,6 +119,20 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 **These Qiskit versions are unmaintained**. This means that if a bug or issue is found in these versions, they **will not be updated**, and the **recommended action is to upgrade** to a maintained version.  
 
 ---
+
+# Qiskit 2.2
+
+> Qiskit 2.2 (released on Sep 19, 2025) was superseded by Qiskit 2.3 (released on Sep 18, 2025), which is fully backward compatible. Upgrading to the latest Qiskit 2.x version is highly recommended.
+
+ - Expand C FFI: [Transpiler function and passes](https://github.com/Qiskit/qiskit/issues/14245)
+ - Keep oxidizing:
+   * [Transpiler passes for preset passmanagers](https://github.com/Qiskit/qiskit/issues/12208)
+   * [Parameter classes](https://github.com/Qiskit/qiskit/pull/14757)
+   * [QPY serialization](https://github.com/Qiskit/qiskit/issues/13131)
+ - Working towards building a fault-tolerant transpiler:
+   * [Litinski transform](https://github.com/Qiskit/qiskit/issues/14657)
+ - [Expand target model for more constraints on instruction parameters](https://github.com/Qiskit/qiskit/issues/13784)
+
 
 # Qiskit 2.1
 
