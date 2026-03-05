@@ -74,9 +74,11 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 <details>
   <summary>Legend</summary>
+
 | Priority  | | Status |
 | ------------| --- | ------------- |
 | `P0` Blocker for this release <br/> `P1` Important, but not a blocker <br/> `P2` A nice-to-have <br/> `DP` Deprioritized | | `⏸️` Not yet started <br/> `▶️` On track. On the right path to make it into the release <br/>  `⚠️` At risk. There’s a chance this might need to be bumped to the next release <br/> `⤴️` Deferred to the next release. Very low chances to get in this release <br/>`🛑` On hold or blocked <br/>`✅` Done or practically done |  
+
 </details>
 
 # Qiskit 2.3
