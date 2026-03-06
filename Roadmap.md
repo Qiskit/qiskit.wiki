@@ -55,22 +55,26 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > 🏁 [2.4.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/84)
 
  - **Building C FFI**: Move Qiskit closer to safe transpiler passes with custom gates as a `pip install`-able C extension module
-   * `P1`: [remove `libpython` from `libqiskit`](https://github.com/Qiskit/qiskit/issues/14240)
-   * `P0▶️`: [be able to define custom gates in Rust or C](https://github.com/Qiskit/qiskit/pull/15684)
-   * `P0`: [support safe Python extension modules](https://github.com/Qiskit/qiskit/issues/15572)
-   * `P1`: [Parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
-   * `P1`: extend the interface to call passes with `DAGCircuit` as a parameter
-   * `P1✅` [QPY serialization in Rust](https://github.com/Qiskit/qiskit/pull/14166)
+   * `P1▶️`: [remove `libpython` from `libqiskit`](https://github.com/Qiskit/qiskit/issues/14240)
+   * Towards custom gates in Rust and C:
+     - `P0▶️`: [initial support for custom gates in Rust](https://github.com/Qiskit/qiskit/pull/15684)
+   * `P0▶️`: [support safe Python extension modules](https://github.com/Qiskit/qiskit/issues/15572)
+   * `P1▶️`: [support for parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
+   * `P1✅`: [extend the interface to call passes with `DAGCircuit` as a parameter](https://github.com/Qiskit/qiskit/pull/15614)
+   * QPY serialization
+      * `P1✅`: [port to Rust](https://github.com/Qiskit/qiskit/pull/14166)
+      * `P2✅`: [support for loading older QPY versions](https://github.com/Qiskit/qiskit/pull/15663)
  - **Transpiler improvements**: New transpiler features and performance improvements in runtime and algorithms.  
-   * new `UnitarySynthesis` work to enable parallel 2Q optimization
-   * Audit preset pass manager to to remove or adjust transpilation pipelines
+   * `P2⚠️`: [new `UnitarySynthesis` work to enable parallel 2Q optimization](https://github.com/Qiskit/qiskit/pull/13419)
+   * `P2⚠️`: Audit preset pass manager to remove or adjust transpilation pipelines
  - **Dynamic circuits**:
-   * [Annotations for individual `PackedInstructions` to prepare for Rust-native annotations later](https://github.com/Qiskit/qiskit/pull/15652)
+   * `P0✅` [Annotations for individual `PackedInstructions` to prepare for Rust-native annotations later](https://github.com/Qiskit/qiskit/pull/15277)
    * Custom `call` instruction based on the [new ControlFlow structure](https://github.com/Qiskit/qiskit/pull/14568)
  - **Work toward fault tolerance**: Improve optimization of fault-tolerant circuits <!-- demo: show improvement on performance / memory benchmarks of compilation of PPM and PauliEvo gate -->
    * [what is needed for a preset passmanager that support FT circuits?](https://github.com/Qiskit/qiskit/issues/15457)
      - `P0▶️`: [Improved clifford-T pipeline](https://github.com/Qiskit/qiskit/pull/15625)
-   * `P1`: [port `PauliEvolutionGate` to Rust](https://github.com/Qiskit/qiskit/issues/15450)
+     - `P2▶️`: [new `SynthesizeRZRotations` pass](https://github.com/Qiskit/qiskit/pull/15641])
+   * `P1✅`: [Add `PauliProductRotationGate` to eventually replace `PauliEvolutionGate`](https://github.com/Qiskit/qiskit/pull/15720)
 
 <details>
   <summary>Legend</summary>
