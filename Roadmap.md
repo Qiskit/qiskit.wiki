@@ -30,21 +30,34 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 - No new features
 - Probably some minimal last-minute deprecations
 
+# Qiskit 2.7
+
+> 📋 [Qiskit 2.7 backlog board](https://github.com/orgs/Qiskit/projects/70)  
+> 🏁 [2.7.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/95)
+
+ - ...
+
+# Qiskit 2.6
+
+> 📋 [Qiskit 2.6 backlog board](https://github.com/orgs/Qiskit/projects/69)  
+> 🏁 [2.6.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/94)
+
+ - ...
+
 </details>
 
 
 # Qiskit 2.5
 
-> 🏁 [2.5.0 milestone (without planned release dates yet)](https://github.com/Qiskit/qiskit/milestone/93)
+> 📋 [Qiskit 2.5 backlog board](https://github.com/orgs/Qiskit/projects/64)  
+> 🏁 [2.5.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/93)
 
- * Deferred from previous releases
  * Rust/C pass manager
  * Circuit "floor planning” for fitting "larger" virtual circuits into smaller physical devices by reuse, etc
  * Some support for doing resource estimation <!-- (perhaps then tagging instructions with annotations to control high-level synthesis error budgets) -->
  * New OpenQASM 3 handling
  * [`BasisConstructor`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses) as a more efficient alternative to `BasisTranslator`
 
-</details>
 
 # Qiskit 2.4
 
