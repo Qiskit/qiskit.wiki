@@ -55,7 +55,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  * [Add BackendV3 as abstraction interface definition for executor](https://github.com/Qiskit/qiskit/issues/15902)
  * C interface - provide a C interface construct/call/use components that existed in the Python inteface 
    - Control Flow
-   - `P0`: [initial support for custom gates in Rust](https://github.com/Qiskit/qiskit/pull/15684)
+   - `P1`: [initial support for custom gates in Rust](https://github.com/Qiskit/qiskit/pull/15684)
    - `P1`: [remove `libpython` from `libqiskit`](https://github.com/Qiskit/qiskit/issues/14240)
  * **Transpiler improvements**: New transpiler features and performance improvements in runtime and algorithms.  
    - `P2`: [new `UnitarySynthesis` work to enable parallel 2Q optimization](https://github.com/Qiskit/qiskit/pull/13419)
