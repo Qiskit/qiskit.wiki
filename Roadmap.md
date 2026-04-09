@@ -52,7 +52,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > 📋 [Qiskit 2.5 backlog board](https://github.com/orgs/Qiskit/projects/64)  
 > 🏁 [2.5.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/93)
 
- * Add BackendV3 as abstraction interface definition for executor -> epic pending
+ * Add BackendV3 as abstraction interface definition for executor
  * C interface - provide a C interface construct/call/use components that existed in the Python inteface 
    - Control Flow
    - `P0`: [initial support for custom gates in Rust](https://github.com/Qiskit/qiskit/pull/15684)
