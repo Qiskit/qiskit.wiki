@@ -52,11 +52,20 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > 📋 [Qiskit 2.5 backlog board](https://github.com/orgs/Qiskit/projects/64)  
 > 🏁 [2.5.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/93)
 
- * Rust/C pass manager
- * Circuit "floor planning” for fitting "larger" virtual circuits into smaller physical devices by reuse, etc
- * Some support for doing resource estimation <!-- (perhaps then tagging instructions with annotations to control high-level synthesis error budgets) -->
- * New OpenQASM 3 handling
- * [`BasisConstructor`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses) as a more efficient alternative to `BasisTranslator`
+ * Add BackendV3 as abstraction interface definition for executor -> epic pending
+ * C interface - provide a C interface construct/call/use components that existed in the Python inteface 
+   - Control Flow
+   - `P0`: [initial support for custom gates in Rust](https://github.com/Qiskit/qiskit/pull/15684)
+   - `P1`: [remove `libpython` from `libqiskit`](https://github.com/Qiskit/qiskit/issues/14240)
+ * **Transpiler improvements**: New transpiler features and performance improvements in runtime and algorithms.  
+   - `P2`: [new `UnitarySynthesis` work to enable parallel 2Q optimization](https://github.com/Qiskit/qiskit/pull/13419)
+   - `P2`: Audit preset pass manager to remove or adjust transpilation pipelines
+   - Dedicated transpiler pipeline to compile to PBC
+ * Clifford measurement post-processing
+ * Introduction of Block Encoding notions/structures in Qiskit
+   - rust (module/crate?) block encoding representation, independently of Qiskit
+   - abstract gate-type that can be decomposed and treated by transpiler
+ * `DP` [`BasisConstructor`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses) as a more efficient alternative to `BasisTranslator`
 
 
 # Qiskit 2.4
@@ -68,18 +77,18 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > 🏁 [2.4.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/84)
 
  - **Building C FFI**: Move Qiskit closer to safe transpiler passes with custom gates as a `pip install`-able C extension module
-   * `P1▶️`: [remove `libpython` from `libqiskit`](https://github.com/Qiskit/qiskit/issues/14240)
+   * `P1⤴️`: [remove `libpython` from `libqiskit`](https://github.com/Qiskit/qiskit/issues/14240)
    * Towards custom gates in Rust and C:
-     - `P0▶️`: [initial support for custom gates in Rust](https://github.com/Qiskit/qiskit/pull/15684)
-   * `P0▶️`: [support safe Python extension modules](https://github.com/Qiskit/qiskit/issues/15572)
-   * `P1▶️`: [support for parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
+     - `P0⤴️`: [initial support for custom gates in Rust](https://github.com/Qiskit/qiskit/pull/15684)
+   * `P0✅`: [support safe Python extension modules](https://github.com/Qiskit/qiskit/issues/15572)
+   * `P1✅`: [support for parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
    * `P1✅`: [extend the interface to call passes with `DAGCircuit` as a parameter](https://github.com/Qiskit/qiskit/pull/15614)
    * QPY serialization
       * `P1✅`: [port to Rust](https://github.com/Qiskit/qiskit/pull/14166)
       * `P2✅`: [support for loading older QPY versions](https://github.com/Qiskit/qiskit/pull/15663)
  - **Transpiler improvements**: New transpiler features and performance improvements in runtime and algorithms.  
-   * `P2⚠️`: [new `UnitarySynthesis` work to enable parallel 2Q optimization](https://github.com/Qiskit/qiskit/pull/13419)
-   * `P2⚠️`: Audit preset pass manager to remove or adjust transpilation pipelines
+   * `P2⤴️`: [new `UnitarySynthesis` work to enable parallel 2Q optimization](https://github.com/Qiskit/qiskit/pull/13419)
+   * `P2⤴️`: Audit preset pass manager to remove or adjust transpilation pipelines
  - **Dynamic circuits**:
    * `P0✅` [Annotations for individual `PackedInstructions` to prepare for Rust-native annotations later](https://github.com/Qiskit/qiskit/pull/15277)
    * Custom `call` instruction based on the [new ControlFlow structure](https://github.com/Qiskit/qiskit/pull/14568)
