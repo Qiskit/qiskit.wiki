@@ -52,21 +52,38 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > 📋 [Qiskit 2.5 backlog board](https://github.com/orgs/Qiskit/projects/64)  
 > 🏁 [2.5.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/93)
 
- * [Add BackendV3 as abstraction interface definition for executor](https://github.com/Qiskit/qiskit/issues/15902)
- * C interface - provide a C interface construct/call/use components that existed in the Python inteface 
-   - Control Flow
-   - `P1`: [initial support for custom gates in Rust](https://github.com/Qiskit/qiskit/pull/15684)
-   - `P1`: [remove `libpython` from `libqiskit`](https://github.com/Qiskit/qiskit/issues/14240)
- * **Transpiler improvements**: New transpiler features and performance improvements in runtime and algorithms.  
-   - `P2`: [new `UnitarySynthesis` work to enable parallel 2Q optimization](https://github.com/Qiskit/qiskit/pull/13419)
-   - `P2`: Audit preset pass manager to remove or adjust transpilation pipelines
-   - Dedicated transpiler pipeline to compile to PBC
+ * [Add BackendV3 as abstraction interface definition for executor](https://github.com/Qiskit/qiskit/issues/15902) <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
  * Clifford measurement post-processing
- * Introduction of Block Encoding notions/structures in Qiskit
-   - rust (module/crate?) block encoding representation, independently of Qiskit
-   - abstract gate-type that can be decomposed and treated by transpiler
+ * [Deepen Python independence of core Qiskit infrastructure](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Python+independence)
  * `DP` [`BasisConstructor`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses) as a more efficient alternative to `BasisTranslator`
 
+**C interface** - Work that extends or enhances the C API and its use  
+<sup>[`C API` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=C+API)</sup>
+
+   - Control Flow:
+     * [Expose low-level creation](https://github.com/Qiskit/qiskit/issues/15981)
+     * [Expose traversing operations](https://github.com/Qiskit/qiskit/issues/15980)
+   - `P1`: [initial support for custom gates in Rust](https://github.com/Qiskit/qiskit/pull/15684)
+   - `P1`: [remove `libpython` from `libqiskit`](https://github.com/Qiskit/qiskit/issues/14240)
+
+**General transpiler improvements**: New transpiler features and performance improvements in runtime and algorithms  
+<sup>[`Performance` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Performance)</sup>
+
+   - `P2`: [new `UnitarySynthesis` work to enable parallel 2Q optimization](https://github.com/Qiskit/qiskit/pull/13419)
+   - `P2`: Audit preset pass manager to remove or adjust transpilation pipelines
+   - Some form of constant propagation, similar to https://github.com/1ucian0/rpo   
+
+**Dynamic circuits**
+   - [Range support](https://github.com/Qiskit/qiskit/pull/14618)   
+   - support for variable in the measurment
+
+**Work towards fault-tolerance**: Improve compiling and optimization of fault-tolerant ISA circuits  
+<sup>[`fault tolerance` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Fault+tolerance)</sup>
+
+* [Dedicated transpiler pipeline to compile to PBC](https://github.com/Qiskit/qiskit/issues/15860)
+* Introduction of Block Encoding notions/structures in Qiskit
+   - rust (module/crate?) block encoding representation, independently of Qiskit
+   - abstract gate-type that can be decomposed and treated by transpiler
 
 # Qiskit 2.4
 
