@@ -27,38 +27,40 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.5
 
+> [!TIP]  
+> **Qiskit 2.4** is not released yet and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
+
 > 📋 [Qiskit 2.5 backlog board](https://github.com/orgs/Qiskit/projects/64)  
 > 🏁 [2.5.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/93)
 
- * [Add BackendV3 as abstraction interface definition for executor](https://github.com/Qiskit/qiskit/issues/15902) <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
+ * `P0▶️`[Add BackendV3 as abstraction interface definition for executor](https://github.com/Qiskit/qiskit/issues/15902) <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
  * Clifford measurement post-processing
- * [Deepen Python independence of core Qiskit infrastructure](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Python+independence)
- * `DP` [`BasisConstructor`](https://github.com/Qiskit/qiskit-basis-constructor?tab=readme-ov-file#expected-uses) as a more efficient alternative to `BasisTranslator`
+ * `P1▶️`[Deepen Python independence of core Qiskit infrastructure](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Python+independence)
 
 **C interface** - Work that extends or enhances the C API and its use  
 <sup>[`C API` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=C+API)</sup>
 
    - Control Flow:
-     * [Expose low-level creation](https://github.com/Qiskit/qiskit/issues/15981)
-     * [Expose traversing operations](https://github.com/Qiskit/qiskit/issues/15980)
+     * `P1` [Expose low-level creation](https://github.com/Qiskit/qiskit/issues/15981)
+     * `P0` [Expose traversing operations](https://github.com/Qiskit/qiskit/issues/15980)
    - `P1`: [initial support for custom gates in Rust](https://github.com/Qiskit/qiskit/pull/15684)
    - `P1`: [remove `libpython` from `libqiskit`](https://github.com/Qiskit/qiskit/issues/14240)
 
 **General transpiler improvements**: New transpiler features and performance improvements in runtime and algorithms  
 <sup>[`Performance` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Performance)</sup>
 
-   - `P2`: [new `UnitarySynthesis` work to enable parallel 2Q optimization](https://github.com/Qiskit/qiskit/pull/13419)
-   - `P2`: Audit preset pass manager to remove or adjust transpilation pipelines
+   - `P2` [new `UnitarySynthesis` work to enable parallel 2Q optimization](https://github.com/Qiskit/qiskit/pull/13419)
+   - `P2` Audit preset pass manager to remove or adjust transpilation pipelines
    - Some form of constant propagation, similar to https://github.com/1ucian0/rpo   
 
 **Dynamic circuits**
-   - [Range support](https://github.com/Qiskit/qiskit/pull/14618)   
-   - support for variable in the measurment
+   - `P1` [Range support](https://github.com/Qiskit/qiskit/pull/14618)   
+   - support for variable in the measurement
 
 **Work towards fault-tolerance**: Improve compiling and optimization of fault-tolerant ISA circuits  
 <sup>[`fault tolerance` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Fault+tolerance)</sup>
 
-* [Dedicated transpiler pipeline to compile to PBC](https://github.com/Qiskit/qiskit/issues/15860)
+* `P0` [Dedicated transpiler pipeline to compile to PBC](https://github.com/Qiskit/qiskit/issues/15860)
 * Introduction of Block Encoding notions/structures in Qiskit
    - rust (module/crate?) block encoding representation, independently of Qiskit
    - abstract gate-type that can be decomposed and treated by transpiler
@@ -74,42 +76,40 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.4
 
-> [!TIP]  
-> **Qiskit 2.4** is not released yet and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
+> [!IMPORTANT]  
+> **Qiskit 2.4** is the current stable release.
+> Bug fixes are delivered through patch releases or in the next minor release, which typically follows about 3 months after 2.4.0.
 
-> 📋 [Qiskit 2.4 backlog board](https://github.com/orgs/Qiskit/projects/63)  
-> 🏁 [2.4.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/84)
+> 📝 [2.4 Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/2.4)  
+> 🚀 [2.4 Release Summary](https://www.ibm.com/quantum/blog/qiskit-2-4-release-summary)  
+> 🏁 [~2.4.1 milestone~](https://github.com/Qiskit/qiskit/milestone/98)  
+> 🏁 [~2.4.0 milestone~](https://github.com/Qiskit/qiskit/milestone/84)
 
  - **Building C FFI**: Move Qiskit closer to safe transpiler passes with custom gates as a `pip install`-able C extension module
-   * `P1⤴️`: [remove `libpython` from `libqiskit`](https://github.com/Qiskit/qiskit/issues/14240)
-   * Towards custom gates in Rust and C:
-     - `P0⤴️`: [initial support for custom gates in Rust](https://github.com/Qiskit/qiskit/pull/15684)
-   * `P0✅`: [support safe Python extension modules](https://github.com/Qiskit/qiskit/issues/15572)
-   * `P1✅`: [support for parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
-   * `P1✅`: [extend the interface to call passes with `DAGCircuit` as a parameter](https://github.com/Qiskit/qiskit/pull/15614)
+   * [support safe Python extension modules](https://github.com/Qiskit/qiskit/issues/15572)
+   * [support for parameterized circuit](https://github.com/Qiskit/qiskit/issues/14990)
+   * [extend the interface to call passes with `DAGCircuit` as a parameter](https://github.com/Qiskit/qiskit/pull/15614)
    * QPY serialization
-      * `P1✅`: [port to Rust](https://github.com/Qiskit/qiskit/pull/14166)
-      * `P2✅`: [support for loading older QPY versions](https://github.com/Qiskit/qiskit/pull/15663)
+      * [port to Rust](https://github.com/Qiskit/qiskit/pull/14166)
+      * [support for loading older QPY versions](https://github.com/Qiskit/qiskit/pull/15663)
  - **Transpiler improvements**: New transpiler features and performance improvements in runtime and algorithms.  
-   * `P2⤴️`: [new `UnitarySynthesis` work to enable parallel 2Q optimization](https://github.com/Qiskit/qiskit/pull/13419)
-   * `P2⤴️`: Audit preset pass manager to remove or adjust transpilation pipelines
  - **Dynamic circuits**:
-   * `P0✅` [Annotations for individual `PackedInstructions` to prepare for Rust-native annotations later](https://github.com/Qiskit/qiskit/pull/15277)
+   * [Annotations for individual `PackedInstructions` to prepare for Rust-native annotations later](https://github.com/Qiskit/qiskit/pull/15277)
    * Custom `call` instruction based on the [new ControlFlow structure](https://github.com/Qiskit/qiskit/pull/14568)
  - **Work toward fault tolerance**: Improve optimization of fault-tolerant circuits <!-- demo: show improvement on performance / memory benchmarks of compilation of PPM and PauliEvo gate -->
    * [what is needed for a preset passmanager that support FT circuits?](https://github.com/Qiskit/qiskit/issues/15457)
-     - `P0✅`: [Improved clifford-T pipeline](https://github.com/Qiskit/qiskit/pull/15625)
-     - `P2✅`: [new `SynthesizeRZRotations` pass](https://github.com/Qiskit/qiskit/pull/15641])
-   * `P1✅`: [Add `PauliProductRotationGate` to eventually replace `PauliEvolutionGate`](https://github.com/Qiskit/qiskit/pull/15720)
+     - [Improved clifford-T pipeline](https://github.com/Qiskit/qiskit/pull/15625)
+     - [new `SynthesizeRZRotations` pass](https://github.com/Qiskit/qiskit/pull/15641])
+   * [Add `PauliProductRotationGate` to eventually replace `PauliEvolutionGate`](https://github.com/Qiskit/qiskit/pull/15720)
 
 <details>
-  <summary>Legend</summary>
+  <summary>Show unmaintained releases</summary>
 
-| Priority  | | Status |
-| ------------| --- | ------------- |
-| `P0` Blocker for this release <br/> `P1` Important, but not a blocker <br/> `P2` A nice-to-have <br/> `DP` Deprioritized | | `⏸️` Not yet started <br/> `▶️` On track. On the right path to make it into the release <br/>  `⚠️` At risk. There’s a chance this might need to be bumped to the next release <br/> `⤴️` Deferred to the next release. Very low chances to get in this release <br/>`🛑` On hold or blocked <br/>`✅` Done or practically done |  
+---
 
-</details>
+**These Qiskit versions are unmaintained**. This means that if a bug or issue is found in these versions, they **will not be updated**, and the **recommended action is to upgrade** to a maintained version.  
+
+---
 
 # Qiskit 2.3
 
@@ -142,17 +142,8 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > 🏁 [1.4.6 milestone](https://github.com/Qiskit/qiskit/milestone/91) to be released, if necessary (only security bug fixes)  
 
 > [!IMPORTANT]
-> Qiskit 1.4 is the last minor release of 1.*. As such, it had extended bug-fix support until Oct 13, 2025 (with the release of [1.4.5](https://pypi.org/project/qiskit/1.4.5/). 1.4 is the transitional release. Therefore, if no deprecation warnings are raised in 1.4, you are probably ready to move to 2.0.
-> **The 1.4 series has security support until April 2026**.
-
-<details>
-  <summary>Show unmaintained releases</summary>
-
----
-
-**These Qiskit versions are unmaintained**. This means that if a bug or issue is found in these versions, they **will not be updated**, and the **recommended action is to upgrade** to a maintained version.  
-
----
+> Qiskit 1.4 was the last minor release of `1.*`. As such, it had extended bug-fix support until Oct 13, 2025 (with the release of [1.4.5](https://pypi.org/project/qiskit/1.4.5/). 1.4 was the transitional release. Therefore, if no deprecation warnings are raised in 1.4, you are probably ready to move to 2.0.
+> The 1.4 series had security support until April 2026.
 
 # Qiskit 2.2
 
