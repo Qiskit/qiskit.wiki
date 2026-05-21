@@ -33,7 +33,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > 📋 [Qiskit 2.5 backlog board](https://github.com/orgs/Qiskit/projects/64)  
 > 🏁 [2.5.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/93)
 
- * `P0▶️`[Add BackendV3 as abstraction interface definition for executor](https://github.com/Qiskit/qiskit/issues/15902) <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
+ * `P0▶️`[Towards BackendV3 abstraction interface definition for executor](https://github.com/Qiskit/qiskit/issues/15902) <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
  * Clifford measurement post-processing
  * `P1▶️`[Deepen Python independence of core Qiskit infrastructure](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Python+independence)
 
