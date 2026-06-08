@@ -28,7 +28,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 # Qiskit 2.5
 
 > [!TIP]  
-> **Qiskit 2.4** is not released yet and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
+> **Qiskit 2.5** is not released yet and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
 
 > 📋 [Qiskit 2.5 backlog board](https://github.com/orgs/Qiskit/projects/64)  
 > 🏁 [2.5.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/93)
