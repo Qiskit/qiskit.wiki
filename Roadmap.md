@@ -15,15 +15,14 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
  - ...
 
+</details>
+
 # Qiskit 2.6
 
 > 📋 [Qiskit 2.6 backlog board](https://github.com/orgs/Qiskit/projects/69)  
 > 🏁 [2.6.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/94)
 
  - ...
-
-</details>
-
 
 # Qiskit 2.5
 
