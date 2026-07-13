@@ -13,18 +13,12 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > [!TIP]
 > **Qiskit 3.0** is not planned yet
 
-> 📋 Qiskit 3.0 backlog board    
-> 🏁 [3.0.0 milestone](https://github.com/Qiskit/qiskit/milestone/76)
-
  - ...
 
 # Qiskit 2.8
 
-> [!TIP]
-> **Qiskit 2.8** is not released yet and it is under development.
-
-> 📋 Qiskit 2.8 backlog board    
-> 🏁 2.8.0 milestone
+> 📋 [Qiskit 2.8 backlog board](https://github.com/orgs/Qiskit/projects/72)   
+> 🏁 [2.8.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/101)
 
  - ...
 
@@ -50,47 +44,9 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > 📋 [Qiskit 2.6 backlog board](https://github.com/orgs/Qiskit/projects/69)  
 > 🏁 [2.6.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/94)
 
- - ...
-
-# Qiskit 2.5
-
-> [!TIP]  
-> **Qiskit 2.5** is not released yet and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
-
-> 📋 [Qiskit 2.5 backlog board](https://github.com/orgs/Qiskit/projects/64)  
-> 🏁 [2.5.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/93)
-
  * `P0▶️`[Towards BackendV3 abstraction interface definition for executor](https://github.com/Qiskit/qiskit/issues/15902) <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
- * Clifford measurement post-processing
- * `P1▶️`[Deepen Python independence of core Qiskit infrastructure](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Python+independence)
 
-**C interface** - Work that extends or enhances the C API and its use  
-<sup>[`C API` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=C+API)</sup>
 
-   - Control Flow:
-     * `P1` [Expose low-level creation](https://github.com/Qiskit/qiskit/issues/15981)
-     * `P0` [Expose traversing operations](https://github.com/Qiskit/qiskit/issues/15980)
-   - `P1`: [initial support for custom gates in Rust](https://github.com/Qiskit/qiskit/pull/15684)
-   - `P1`: [remove `libpython` from `libqiskit`](https://github.com/Qiskit/qiskit/issues/14240)
-
-**General transpiler improvements**: New transpiler features and performance improvements in runtime and algorithms  
-<sup>[`Performance` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Performance)</sup>
-
-   - `P2` [new `UnitarySynthesis` work to enable parallel 2Q optimization](https://github.com/Qiskit/qiskit/pull/13419)
-   - `P2` Audit preset pass manager to remove or adjust transpilation pipelines
-   - Some form of constant propagation, similar to https://github.com/1ucian0/rpo   
-
-**Dynamic circuits**
-   - `P1` [Range support](https://github.com/Qiskit/qiskit/pull/14618)   
-   - support for variable in the measurement
-
-**Work towards fault-tolerance**: Improve compiling and optimization of fault-tolerant ISA circuits  
-<sup>[`fault tolerance` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Fault+tolerance)</sup>
-
-* `P0` [Dedicated transpiler pipeline to compile to PBC](https://github.com/Qiskit/qiskit/issues/15860)
-* Introduction of Block Encoding notions/structures in Qiskit
-   - rust (module/crate?) block encoding representation, independently of Qiskit
-   - abstract gate-type that can be decomposed and treated by transpiler
 
 <details>
   <summary>Legend</summary>
@@ -101,16 +57,28 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 </details>
 
+# Qiskit 2.5
+
+> [!TIP]  
+> **Qiskit 2.5** is not released yet and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
+
+> 📋 [Qiskit 2.5 backlog board](https://github.com/orgs/Qiskit/projects/64)  
+> 🏁 [2.5.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/93)
+
+ * [Towards BackendV3 abstraction interface definition for executor](https://github.com/Qiskit/qiskit/issues/15902) <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
+ * Preset pass-managers for Clifford+T and PBC
+ * [Deepen Python independence of core Qiskit infrastructure](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Python+independence)
+ * Expanded C API and increased access via Python and Rust <sup>[`C API` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=C+API)</sup>
+ * Transpiler performance improvements  <sup>[`Performance` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Performance)</sup>
+ * Initial multi-IR staged pass-manager support
+ * New default two-qubit transpiler optimizations.
+
 # Qiskit 2.4
 
-> [!IMPORTANT]  
-> **Qiskit 2.4** is the current stable release.
-> Bug fixes are delivered through patch releases or in the next minor release, which typically follows about 3 months after 2.4.0.
+> Qiskit 2.4 (released on Apr 8, 2026) was superseded by Qiskit 2.5 (released on Jul 2, 2026), which is fully backward compatible. Upgrading to the latest Qiskit 2.x version is highly recommended.
 
 > 📝 [2.4 Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/2.4)  
 > 🚀 [2.4 Release Summary](https://www.ibm.com/quantum/blog/qiskit-2-4-release-summary)  
-> 🏁 [~2.4.1 milestone~](https://github.com/Qiskit/qiskit/milestone/98)  
-> 🏁 [~2.4.0 milestone~](https://github.com/Qiskit/qiskit/milestone/84)
 
  - **Building C FFI**: Move Qiskit closer to safe transpiler passes with custom gates as a `pip install`-able C extension module
    * [support safe Python extension modules](https://github.com/Qiskit/qiskit/issues/15572)
@@ -140,14 +108,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.3
 
-> [!IMPORTANT]  
-> **Qiskit 2.3** is the current stable release.
-> Bug fixes are delivered through patch releases or in the next minor release, which typically follows about 3 months after 2.3.0.
-
-> 📝 [1.4 Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/2.3)  
-> 🚀 [2.3 Release Summary](https://www.ibm.com/quantum/blog/qiskit-2-3-release-summary)     
-> 🏁 [2.3.1 milestone](https://github.com/Qiskit/qiskit/milestone/92)  
-> 🏁 ~[2.3.0 milestone](https://github.com/Qiskit/qiskit/milestone/83)~
+> Qiskit 2.3 (released on Jan 8, 2026) was superseded by Qiskit 2.4 (released on Apr 8, 2026), which is fully backward compatible. Upgrading to the latest Qiskit 2.x version is highly recommended.
 
  - **Building C FFI**: Make it possible to write passes in C. For that: <!-- demo -->
    * `DAGCircuit` C FFI: To build custom transpiler passes in C
@@ -165,16 +126,12 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 1.4
 
-> 📝 [1.4 Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/1.4)   
-> 🏁 [1.4.6 milestone](https://github.com/Qiskit/qiskit/milestone/91) to be released, if necessary (only security bug fixes)  
-
 > [!IMPORTANT]
-> Qiskit 1.4 was the last minor release of `1.*`. As such, it had extended bug-fix support until Oct 13, 2025 (with the release of [1.4.5](https://pypi.org/project/qiskit/1.4.5/). 1.4 was the transitional release. Therefore, if no deprecation warnings are raised in 1.4, you are probably ready to move to 2.0.
-> The 1.4 series had security support until April 2026.
+> Qiskit 1.4 was the last minor release of `1.*`. It had extended bug-fix support until Oct 13, 2025 (with the release of [1.4.5](https://pypi.org/project/qiskit/1.4.5/) and security support until Jun 2026 (with the release of [1.4.6](https://pypi.org/project/qiskit/1.4.6/)).
 
 # Qiskit 2.2
 
-> Qiskit 2.2 (released on Sep 19, 2025) was superseded by Qiskit 2.3 (released on Sep 18, 2025), which is fully backward compatible. Upgrading to the latest Qiskit 2.x version is highly recommended.
+> Qiskit 2.2 (released on Sep 19, 2025) was superseded by Qiskit 2.3 (released on Jan 8, 2026), which is fully backward compatible. Upgrading to the latest Qiskit 2.x version is highly recommended.
 
  - Expand C FFI: [Transpiler function and passes](https://github.com/Qiskit/qiskit/issues/14245)
  - Keep oxidizing:
