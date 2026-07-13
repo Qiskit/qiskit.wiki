@@ -8,16 +8,44 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 <details>
   <summary>upcoming later releases...</summary>
 
-# Qiskit 2.7
+# Qiskit 3.0
 
-> 📋 [Qiskit 2.7 backlog board](https://github.com/orgs/Qiskit/projects/70)  
-> 🏁 [2.7.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/95)
+> [!TIP]
+> **Qiskit 3.0** is not planned yet
+
+> 📋 Qiskit 3.0 backlog board    
+> 🏁 [3.0.0 milestone](https://github.com/Qiskit/qiskit/milestone/76)
+
+ - ...
+
+# Qiskit 2.8
+
+> [!TIP]
+> **Qiskit 2.8** is not released yet and it is under development.
+
+> 📋 Qiskit 2.8 backlog board    
+> 🏁 2.8.0 milestone
 
  - ...
 
 </details>
 
+# Qiskit 2.7
+
+> [!TIP]  
+> **Qiskit 2.7** is not released yet and it is under development.
+
+
+> 📋 [Qiskit 2.7 backlog board](https://github.com/orgs/Qiskit/projects/70)   
+> 🏁 [2.7.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/95)
+
+ - ...
+
 # Qiskit 2.6
+
+> [!TIP]  
+> **Qiskit 2.6** is not released yet and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
+
 
 > 📋 [Qiskit 2.6 backlog board](https://github.com/orgs/Qiskit/projects/69)  
 > 🏁 [2.6.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/94)
