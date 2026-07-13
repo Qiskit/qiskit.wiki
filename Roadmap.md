@@ -27,7 +27,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 # Qiskit 2.7
 
 > [!TIP]  
-> **Qiskit 2.7** is not released yet and it is under development.
+> **Qiskit 2.7 is not released yet** and it is under development.
 
 
 > 📋 [Qiskit 2.7 backlog board](https://github.com/orgs/Qiskit/projects/70)   
@@ -38,7 +38,7 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 # Qiskit 2.6
 
 > [!TIP]  
-> **Qiskit 2.6** is not released yet and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
+> **Qiskit 2.6 is not released yet** and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
 
 
 > 📋 [Qiskit 2.6 backlog board](https://github.com/orgs/Qiskit/projects/69)  
@@ -59,11 +59,13 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.5
 
-> [!TIP]  
-> **Qiskit 2.5** is not released yet and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
+> [!IMPORTANT]  
+> **Qiskit 2.5 is the current stable release**. Bug fixes are delivered through patch releases or in the next minor release, which typically follows about 3 months after 2.5.0 (released on Jul 2, 2026).
 
-> 📋 [Qiskit 2.5 backlog board](https://github.com/orgs/Qiskit/projects/64)  
-> 🏁 [2.5.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/93)
+> 📝 [2.5 Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/2.5)  
+> 🚀 [2.5 Release Summary](https://www.ibm.com/quantum/blog/qiskit-2-5-release-summary)  
+> 🏁 [2.5.1 milestone (next patch release without planned date)](https://github.com/Qiskit/qiskit/milestone/100)  
+> 🏁 [~2.5.0 milestone~](https://github.com/Qiskit/qiskit/milestone/93)  
 
  * [Towards BackendV3 abstraction interface definition for executor](https://github.com/Qiskit/qiskit/issues/15902) <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
  * Preset pass-managers for Clifford+T and PBC
@@ -71,11 +73,11 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  * Expanded C API and increased access via Python and Rust <sup>[`C API` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=C+API)</sup>
  * Transpiler performance improvements  <sup>[`Performance` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Performance)</sup>
  * Initial multi-IR staged pass-manager support
- * New default two-qubit transpiler optimizations.
+ * New default two-qubit transpiler optimizations
 
 # Qiskit 2.4
 
-> Qiskit 2.4 (released on Apr 8, 2026) was superseded by Qiskit 2.5 (released on Jul 2, 2026), which is fully backward compatible. Upgrading to the latest Qiskit 2.x version is highly recommended.
+> Qiskit 2.4 (released on Apr 8, 2026) was **superseded by Qiskit 2.5** (released on Jul 2, 2026), which is fully backward compatible. Upgrading to the latest Qiskit 2.x version is highly recommended.
 
 > 📝 [2.4 Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/2.4)  
 > 🚀 [2.4 Release Summary](https://www.ibm.com/quantum/blog/qiskit-2-4-release-summary)  
