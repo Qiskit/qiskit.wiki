@@ -20,7 +20,17 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > 📋 [Qiskit 2.8 backlog board](https://github.com/orgs/Qiskit/projects/72)   
 > 🏁 [2.8.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/101)
 
- - ...
+ * **C API** - work that extends or enhances the C API and its use <sup>[`C API` full board](https://github.com/orgs/Qiskit/projects/72/views/1?sliceBy%5Bvalue%5D=C+API)</sup>
+
+ * **Fault tolerance** - Work that gets us closer to compiling to a fault-tolerant ISA <sup>[`FT` full board](https://github.com/orgs/Qiskit/projects/72/views/1?sliceBy%5Bvalue%5D=Fault+tolerance)</sup>
+ 
+ * **Python independence** - Work that removes Python from core Qiskit infrastructure <sup>[`Python independence` full board](https://github.com/orgs/Qiskit/projects/72/views/1?sliceBy%5Bvalue%5D=Python+independence)</sup>
+ 
+ * **Performance improvements** - Work to improve the runtime and output quality of existing Qiskit functionality <sup>[`Performance` full board](https://github.com/orgs/Qiskit/projects/72/views/1?sliceBy%5Bvalue%5D=Performance)</sup>
+ 
+ * **Backend V3** - Add a new version of the backend abstract interface that is Rust native and exposed to Python and C <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/72/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
+
+ * **Other** ([Usability](https://github.com/orgs/Qiskit/projects/72/views/1?sliceBy%5Bvalue%5D=Usability), [Documentation](https://github.com/orgs/Qiskit/projects/72/views/1?sliceBy%5Bvalue%5D=Documentation), [unclassified](https://github.com/orgs/Qiskit/projects/72/views/1?sliceBy%5Bvalue%5D=_noValue))
 
 </details>
 
@@ -29,11 +39,21 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > [!TIP]  
 > **Qiskit 2.7 is not released yet** and it is under development.
 
-
 > 📋 [Qiskit 2.7 backlog board](https://github.com/orgs/Qiskit/projects/70)   
 > 🏁 [2.7.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/95)
 
- - ...
+ * **C API** - work that extends or enhances the C API and its use <sup>[`C API` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=C+API)</sup>
+
+ * **Fault tolerance** - Work that gets us closer to compiling to a fault-tolerant ISA <sup>[`FT` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=Fault+tolerance)</sup>
+ 
+ * **Python independence** - Work that removes Python from core Qiskit infrastructure <sup>[`Python independence` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=Python+independence)</sup>
+ 
+ * **Performance improvements** - Work to improve the runtime and output quality of existing Qiskit functionality <sup>[`Performance` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=Performance)</sup>
+ 
+ * **Backend V3** - Add a new version of the backend abstract interface that is Rust native and exposed to Python and C <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
+
+ * **Other** ([Usability](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=Usability), [Documentation](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=Documentation), [unclassified](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=_noValue))
+
 
 # Qiskit 2.6
 
@@ -59,11 +79,10 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  * **Performance improvements** - Work to improve the runtime and output quality of existing Qiskit functionality <sup>[`Performance` full board](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=Performance)</sup>
  
  * **Backend V3** - Add a new version of the backend abstract interface that is Rust native and exposed to Python and C <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
-https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=BackendV3
     * Towards integrate Samplomatic library (for Python and C interfaces)
     * Datamodel for Quantum program
 
- * Other ([Usability](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=Usability), [Documentation](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=Documentation), [unclassified](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=_noValue))
+ * **Other** ([Usability](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=Usability), [Documentation](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=Documentation), [unclassified](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=_noValue))
     * Dynamic circuits:
         - [Range support](https://github.com/Qiskit/qiskit/pull/14618)
 
