@@ -44,18 +44,28 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > 📋 [Qiskit 2.6 backlog board](https://github.com/orgs/Qiskit/projects/69)  
 > 🏁 [2.6.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/94)
 
- * `P0▶️`[Towards BackendV3 abstraction interface definition for executor](https://github.com/Qiskit/qiskit/issues/15902) <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
+ * **C API** - work that extends or enhances the C API and its use <sup>[`C API` full board](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=C+API)</sup>
+    * Pass manager and Staged Pass Manager
+    * [Expose low-level creation](https://github.com/Qiskit/qiskit/issues/15981)
+    * backend representation
 
+ * **Fault tolerance** - Work that gets us closer to compiling to a fault-tolerant ISA <sup>[`FT` full board](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=Fault+tolerance)</sup>
+    * infrastructure for multi-IR
+      - (hopefully) implement PBC IR
+ 
+ * **Python independence** - Work that removes Python from core Qiskit infrastructure <sup>[`Python independence` full board](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=Python+independence)</sup>
+    * Remove Python linker dependency: [remove `libpython` from `libqiskit`](https://github.com/Qiskit/qiskit/issues/14240)
+ 
+ * **Performance improvements** - Work to improve the runtime and output quality of existing Qiskit functionality <sup>[`Performance` full board](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=Performance)</sup>
+ 
+ * **Backend V3** - Add a new version of the backend abstract interface that is Rust native and exposed to Python and C <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
+https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=BackendV3
+    * Towards integrate Samplomatic library (for Python and C interfaces)
+    * Datamodel for Quantum program
 
-
-<details>
-  <summary>Legend</summary>
-
-| Priority  | | Status |
-| ------------| --- | ------------- |
-| `P0` Blocker for this release <br/> `P1` Important, but not a blocker <br/> `P2` A nice-to-have <br/> `DP` Deprioritized | | `⏸️` Not yet started <br/> `▶️` On track. On the right path to make it into the release <br/>  `⚠️` At risk. There’s a chance this might need to be bumped to the next release <br/> `⤴️` Deferred to the next release. Very low chances to get in this release <br/>`🛑` On hold or blocked <br/>`✅` Done or practically done |  
-
-</details>
+ * Other ([Usability](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=Usability), [Documentation](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=Documentation), [unclassified](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=_noValue))
+    * Dynamic circuits:
+        - [Range support](https://github.com/Qiskit/qiskit/pull/14618)
 
 # Qiskit 2.5
 
@@ -67,13 +77,22 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 > 🏁 [2.5.1 milestone (next patch release without planned date)](https://github.com/Qiskit/qiskit/milestone/100)  
 > 🏁 [~2.5.0 milestone~](https://github.com/Qiskit/qiskit/milestone/93)  
 
- * [Towards BackendV3 abstraction interface definition for executor](https://github.com/Qiskit/qiskit/issues/15902) <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
+ * [Towards BackendV3 abstraction interface definition for executor](https://github.com/Qiskit/qiskit/issues/15902)
  * Preset pass-managers for Clifford+T and PBC
  * [Deepen Python independence of core Qiskit infrastructure](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Python+independence)
- * Expanded C API and increased access via Python and Rust <sup>[`C API` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=C+API)</sup>
- * Transpiler performance improvements  <sup>[`Performance` full board](https://github.com/orgs/Qiskit/projects/64/views/1?sliceBy%5Bvalue%5D=Performance)</sup>
+ * Expanded C API and increased access via Python and Rust
+ * Transpiler performance improvements
  * Initial multi-IR staged pass-manager support
  * New default two-qubit transpiler optimizations
+
+<details>
+  <summary>Show unmaintained releases</summary>
+
+---
+
+**These Qiskit versions are unmaintained**. This means that if a bug or issue is found in these versions, they **will not be updated**, and the **recommended action is to upgrade** to a maintained version.  
+
+---
 
 # Qiskit 2.4
 
@@ -99,14 +118,6 @@ This roadmap is intended to provide guidance and does not constitute a contractu
      - [new `SynthesizeRZRotations` pass](https://github.com/Qiskit/qiskit/pull/15641])
    * [Add `PauliProductRotationGate` to eventually replace `PauliEvolutionGate`](https://github.com/Qiskit/qiskit/pull/15720)
 
-<details>
-  <summary>Show unmaintained releases</summary>
-
----
-
-**These Qiskit versions are unmaintained**. This means that if a bug or issue is found in these versions, they **will not be updated**, and the **recommended action is to upgrade** to a maintained version.  
-
----
 
 # Qiskit 2.3
 
