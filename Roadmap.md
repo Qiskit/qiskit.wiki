@@ -44,9 +44,16 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
  * **C API** - work that extends or enhances the C API and its use <sup>[`C API` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=C+API)</sup>
 
+   * Declare the C API a stable interface with ABI and API stability definitions
+
  * **Fault tolerance** - Work that gets us closer to compiling to a fault-tolerant ISA <sup>[`FT` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=Fault+tolerance)</sup>
  
- * **Python independence** - Work that removes Python from core Qiskit infrastructure <sup>[`Python independence` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=Python+independence)</sup>
+    * Abstract Target definition
+       - A target for FT compilation
+    * IR Framework (MLIR inspired): Towards high level IR framework
+    * Arithmetic IR
+
+ * ~**Python independence** - Work that removes Python from core Qiskit infrastructure <sup>[`Python independence` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=Python+independence)</sup>~ It might be fully done in 2.6. Or not.
  
  * **Performance improvements** - Work to improve the runtime and output quality of existing Qiskit functionality <sup>[`Performance` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=Performance)</sup>
  
