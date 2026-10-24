@@ -60,12 +60,11 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.6
 
-> [!TIP]  
-> **Qiskit 2.6 is not released yet** and it is under development. However, you can install it from source by running `pip install .` in the directory containing the code from the `main` branch.
+> [!IMPORTANT]  
+> **Qiskit 2.6 is the current stable release**. Bug fixes are delivered through patch releases or in the next minor release, which typically follows about 3 months after 2.6.0 (released on Oct 16, 2026).
 
-
-> 📋 [Qiskit 2.6 backlog board](https://github.com/orgs/Qiskit/projects/69)  
-> 🏁 [2.6.0 milestone (with planned release dates)](https://github.com/Qiskit/qiskit/milestone/94)
+> 📝 [2.6 Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/2.6)  
+> 🚀 [2.6 Release Summary](https://www.ibm.com/quantum/blog/qiskit-2-6-release-summary)  
 
  * **C API** - work that extends or enhances the C API and its use <sup>[`C API` full board](https://github.com/orgs/Qiskit/projects/69/views/1?sliceBy%5Bvalue%5D=C+API)</sup>
     * Pass manager and Staged Pass Manager
@@ -91,13 +90,13 @@ This roadmap is intended to provide guidance and does not constitute a contractu
 
 # Qiskit 2.5
 
+> Qiskit 2.5 (released on Jul 2, 2026) was **superseded by Qiskit 2.6** (released on Oct 16, 2026), which is fully backward compatible. Upgrading to the latest Qiskit 2.x version is highly recommended.
+
 > [!IMPORTANT]  
 > **Qiskit 2.5 is the current stable release**. Bug fixes are delivered through patch releases or in the next minor release, which typically follows about 3 months after 2.5.0 (released on Jul 2, 2026).
 
 > 📝 [2.5 Release Notes](https://docs.quantum.ibm.com/api/qiskit/release-notes/2.5)  
 > 🚀 [2.5 Release Summary](https://www.ibm.com/quantum/blog/qiskit-2-5-release-summary)  
-> 🏁 [2.5.1 milestone (next patch release without planned date)](https://github.com/Qiskit/qiskit/milestone/100)  
-> 🏁 [~2.5.0 milestone~](https://github.com/Qiskit/qiskit/milestone/93)  
 
  * [Towards BackendV3 abstraction interface definition for executor](https://github.com/Qiskit/qiskit/issues/15902)
  * Preset pass-managers for Clifford+T and PBC
