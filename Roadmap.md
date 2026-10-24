@@ -45,17 +45,65 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  * **C API** - work that extends or enhances the C API and its use <sup>[`C API` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=C+API)</sup>
 
    * Declare the C API a stable interface with ABI and API stability definitions
+   * Transpiler from C:
+     - [Expose Qiskit's transpiler pass library to C](https://github.com/Qiskit/qiskit/issues/17251)
+     - [Enable `QkPassContext` access](https://github.com/Qiskit/qiskit/issues/17250), so passes written in C can share information
+   * Classical expressions and variables:
+     - [Extend the C API to support creation of classical expressions](https://github.com/Qiskit/qiskit/issues/16667) ([#16180](https://github.com/Qiskit/qiskit/pull/16180))
+     - [Support for non-standalone variables](https://github.com/Qiskit/qiskit/issues/17101) ([#17141](https://github.com/Qiskit/qiskit/pull/17141))
+   * Circuit introspection and construction:
+     - [Retrieve and query custom operations from the C API](https://github.com/Qiskit/qiskit/issues/16622) ([#16808](https://github.com/Qiskit/qiskit/pull/16808))
+     - [`qk_circuit_box` to build `box` control-flow instructions](https://github.com/Qiskit/qiskit/pull/16743)
+     - [PBC access functions for `QkDag`](https://github.com/Qiskit/qiskit/issues/17298)
+     - [Expose the OpenQASM 2 importer to the C API](https://github.com/Qiskit/qiskit/pull/16926)
+   * `Target` coverage: [`Delay` support](https://github.com/Qiskit/qiskit/issues/14536) and [angle bounds plus the angle-wrapping pass](https://github.com/Qiskit/qiskit/issues/15307)
+   * [Remove the `libpython` dependency on the standalone `libqiskit` build](https://github.com/Qiskit/qiskit/issues/14240)
 
  * **Fault tolerance** - Work that gets us closer to compiling to a fault-tolerant ISA <sup>[`FT` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=Fault+tolerance)</sup>
-   * Add MIR
+   * Add MIR, the middle-end intermediate representation for fault-tolerant compilation ([RFC](https://github.com/Qiskit/RFCs/pull/82))
+     - [Base structures for MIR](https://github.com/Qiskit/qiskit/pull/17074) and the [`LineGraph` data structure](https://github.com/Qiskit/qiskit/pull/17153)
+     - [`Qid`](https://github.com/Qiskit/qiskit/pull/17209) and the [`ResourceTable` context object](https://github.com/Qiskit/qiskit/pull/17210)
+     - [`Symbol`/`SymbolTable`](https://github.com/Qiskit/qiskit/pull/17219) and [`MirInstruction`/`MirOp`](https://github.com/Qiskit/qiskit/pull/17304)
+   * Multi-IR pass manager across Rust/C/Python ([RFC](https://github.com/Qiskit/RFCs/pull/81))
+     - [IR handoff between C and Python](https://github.com/Qiskit/qiskit/issues/17247) and a [shared pass manager instance](https://github.com/Qiskit/qiskit/issues/17248)
+     - [Access to common Rust/C/Python types in `PassContext`](https://github.com/Qiskit/qiskit/issues/17249)
+     - [Callbacks for the new pass manager](https://github.com/Qiskit/qiskit/issues/17246)
+   * Pauli-based computation and Clifford+T pipelines:
+     - [Extend `LitinskiTransformation` to 2-qubit rotation gates](https://github.com/Qiskit/qiskit/issues/16353) and [to combine PPRs](https://github.com/Qiskit/qiskit/pull/17194)
+     - [Remove redundant PBC rotations before measure](https://github.com/Qiskit/qiskit/issues/15868)
+     - [Pluggable RZ synthesis for the Clifford+T pipeline](https://github.com/Qiskit/qiskit/issues/15866)
+     - [Zhang's algorithm for optimizing Pauli rotations](https://github.com/Qiskit/qiskit/issues/15086)
 
  * **Python independence** - Work to separate out Python in Qiskit's Rust data model and support compiling without libpython <sup>[`Python independence` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=Python+independence)</sup>
- 
+   * Rust-native error types instead of `PyResult`: [for all Rust-native structs](https://github.com/Qiskit/qiskit/issues/15026) and [in the `qiskit-transpiler` crate](https://github.com/Qiskit/qiskit/issues/16117)
+   * [Remove the `PyO3` dependency on the `qiskit-circuit` crate](https://github.com/Qiskit/qiskit/issues/16716) ([#16804](https://github.com/Qiskit/qiskit/pull/16804))
+   * Complete the Rust pass manager task model: [`Task::Loop`](https://github.com/Qiskit/qiskit/issues/17078), [`Task::Switch`](https://github.com/Qiskit/qiskit/issues/17090) and [type correctness enforced at construction](https://github.com/Qiskit/qiskit/issues/17102)
+   * [Add `Param::Expr` and use it in the Rust `Store` and `Delay`](https://github.com/Qiskit/qiskit/issues/17001)
+   * [Rust-native annotations](https://github.com/Qiskit/qiskit/issues/16661)
+   * [Control-flow support in the Rust circuit drawer](https://github.com/Qiskit/qiskit/pull/16063)
+
  * **Performance improvements** - Work to improve the runtime and output quality of existing Qiskit functionality <sup>[`Performance` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=Performance)</sup>
- 
+   * [Port `PauliEvolutionGate` to Rust](https://github.com/Qiskit/qiskit/issues/15450), starting with its [Rust data model](https://github.com/Qiskit/qiskit/pull/16719)
+   * [Introduce QPY 19, a format that more closely mirrors the Rust data model](https://github.com/Qiskit/qiskit/issues/16814) ([#16943](https://github.com/Qiskit/qiskit/pull/16943), [#17264](https://github.com/Qiskit/qiskit/pull/17264)), for smaller payloads, plus [parallel circuit loading](https://github.com/Qiskit/qiskit/pull/16989)
+   * [Port the `Isometry` decomposition to Rust](https://github.com/Qiskit/qiskit/issues/17081), bottom-up through [`UCGate`/`DiagonalGate`](https://github.com/Qiskit/qiskit/pull/16908), [`MCGupDiag`](https://github.com/Qiskit/qiskit/pull/17086) and [the orchestration itself](https://github.com/Qiskit/qiskit/pull/17151); this also speeds up `StatePreparation` and unitary synthesis
+   * [Port `QFTGate` to Rust](https://github.com/Qiskit/qiskit/pull/16991)
+   * Transpiler tuning: [make Sabre generic over the analysis type](https://github.com/Qiskit/qiskit/pull/15799), [`skip_heuristic_layouts` in `SabreLayout`](https://github.com/Qiskit/qiskit/pull/16481) and a [configurable `TwoQubitPeepholeOptimization` heuristic](https://github.com/Qiskit/qiskit/pull/16290)
+
  * **Backend V3** - Add a new version of the backend abstract interface that is Rust native and exposed to Python and C <sup>[`BackendV3` full board](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=BackendV3)</sup>
+   * [Implement the BackendV3 abstraction](https://github.com/Qiskit/qiskit/issues/16111) in Rust, with Python and C bindings
+   * `QuantumProgram` maturity:
+     - [tracing](https://github.com/Qiskit/qiskit/issues/16110) and [graph manipulation routines](https://github.com/Qiskit/qiskit/issues/16109)
+     - [serialization](https://github.com/Qiskit/qiskit/issues/17047), so a program (or parts of it) can run in a remote environment
+     - [slicing and concatenation `ProgramOp`s](https://github.com/Qiskit/qiskit/issues/17173) and a [bit-packed tensor data model](https://github.com/Qiskit/qiskit/issues/17241)
+   * [`QuantumProgram` randomization](https://github.com/Qiskit/qiskit/issues/17169), a Qiskit-native successor to [Samplomatic](https://github.com/Qiskit/samplomatic)
+   * Migration path: [a `BackendV2`-to-`BackendV3` converter class](https://github.com/Qiskit/qiskit/issues/16141) and a [migration guide](https://github.com/Qiskit/qiskit/issues/16143)
 
  * **Other** ([Usability](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=Usability), [Documentation](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=Documentation), [unclassified](https://github.com/orgs/Qiskit/projects/70/views/1?sliceBy%5Bvalue%5D=_noValue))
+   * QPY: [connect Rust deserialization to Rust custom operations](https://github.com/Qiskit/qiskit/issues/17275), [support gates with non-standard fields in QPY 19](https://github.com/Qiskit/qiskit/issues/17040) and [track `Delay` durations as unsigned integers](https://github.com/Qiskit/qiskit/issues/16972)
+   * Dynamic circuits: [new classical `expr.Range` specification](https://github.com/Qiskit/qiskit/pull/14618)
+   * Transpiler usability: [add `CommutativeOptimization` to the pipeline](https://github.com/Qiskit/qiskit/pull/15464) and [let `HighLevelSynthesis` add ancilla qubits to the output circuit](https://github.com/Qiskit/qiskit/issues/17023)
+   * [Bump the minimum supported Rust version to 1.91](https://github.com/Qiskit/qiskit/pull/17202)
+
 
 
 # Qiskit 2.6
@@ -88,6 +136,16 @@ This roadmap is intended to provide guidance and does not constitute a contractu
     * Dynamic circuits:
         - [Range support](https://github.com/Qiskit/qiskit/pull/14618)
 
+
+<details>
+  <summary>Show unmaintained releases</summary>
+
+---
+
+**These Qiskit versions are unmaintained**. This means that if a bug or issue is found in these versions, they **will not be updated**, and the **recommended action is to upgrade** to a maintained version.  
+
+---
+
 # Qiskit 2.5
 
 > Qiskit 2.5 (released on Jul 2, 2026) was **superseded by Qiskit 2.6** (released on Oct 16, 2026), which is fully backward compatible. Upgrading to the latest Qiskit 2.x version is highly recommended.
@@ -106,14 +164,6 @@ This roadmap is intended to provide guidance and does not constitute a contractu
  * Initial multi-IR staged pass-manager support
  * New default two-qubit transpiler optimizations
 
-<details>
-  <summary>Show unmaintained releases</summary>
-
----
-
-**These Qiskit versions are unmaintained**. This means that if a bug or issue is found in these versions, they **will not be updated**, and the **recommended action is to upgrade** to a maintained version.  
-
----
 
 # Qiskit 2.4
 
